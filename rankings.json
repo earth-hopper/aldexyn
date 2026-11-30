@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026年11月23日 16:08",
+  "lastUpdated": "2026年11月30日 16:44",
   "categories": {
     "ski_men": {
       "title": "Ski Men",
@@ -492,7 +492,7 @@
         },
         {
           "japanRank": 11,
-          "worldRank": 384,
+          "worldRank": 386,
           "name": "Keisuke Tezuka",
           "athleteId": "904799",
           "points": 1357,
@@ -530,7 +530,7 @@
         },
         {
           "japanRank": 12,
-          "worldRank": 413,
+          "worldRank": 415,
           "name": "Rennosuke Takeuchi",
           "athleteId": "906484",
           "points": 1255,
@@ -582,7 +582,7 @@
         },
         {
           "japanRank": 13,
-          "worldRank": 421,
+          "worldRank": 423,
           "name": "Junichiro Munekawa",
           "athleteId": "1158636",
           "points": 1240,
@@ -620,7 +620,7 @@
         },
         {
           "japanRank": 14,
-          "worldRank": 424,
+          "worldRank": 426,
           "name": "Hayato Horie",
           "athleteId": "903055",
           "points": 1230,
@@ -644,7 +644,7 @@
         },
         {
           "japanRank": 15,
-          "worldRank": 435,
+          "worldRank": 437,
           "name": "Yuta Nakazato",
           "athleteId": "1189020",
           "points": 1210,
@@ -675,7 +675,7 @@
         },
         {
           "japanRank": 16,
-          "worldRank": 513,
+          "worldRank": 515,
           "name": "Ryoma Igeta",
           "athleteId": "1169646",
           "points": 1030,
@@ -727,7 +727,7 @@
         },
         {
           "japanRank": 17,
-          "worldRank": 542,
+          "worldRank": 544,
           "name": "Takuya Nakahama",
           "athleteId": "1142108",
           "points": 970,
@@ -758,7 +758,7 @@
         },
         {
           "japanRank": 18,
-          "worldRank": 560,
+          "worldRank": 562,
           "name": "Kakeru Maekawa",
           "athleteId": "904813",
           "points": 930,
@@ -775,7 +775,7 @@
         },
         {
           "japanRank": 19,
-          "worldRank": 576,
+          "worldRank": 578,
           "name": "Kouga Takeda",
           "athleteId": "1517714",
           "points": 900,
@@ -799,7 +799,7 @@
         },
         {
           "japanRank": 20,
-          "worldRank": 690,
+          "worldRank": 693,
           "name": "Takuma Fujita",
           "athleteId": "902764",
           "points": 740,
@@ -823,7 +823,7 @@
         },
         {
           "japanRank": 21,
-          "worldRank": 710,
+          "worldRank": 714,
           "name": "Thomas Espitau",
           "athleteId": "1877229",
           "points": 717,
@@ -868,7 +868,7 @@
         },
         {
           "japanRank": 22,
-          "worldRank": 776,
+          "worldRank": 782,
           "name": "Kaiwa Namiki",
           "athleteId": "904873",
           "points": 639,
@@ -906,7 +906,7 @@
         },
         {
           "japanRank": 23,
-          "worldRank": 792,
+          "worldRank": 798,
           "name": "Atsuya Wada",
           "athleteId": "1482998",
           "points": 604,
@@ -930,7 +930,7 @@
         },
         {
           "japanRank": 24,
-          "worldRank": 793,
+          "worldRank": 799,
           "name": "Shinji Saiki",
           "athleteId": "902756",
           "points": 600,
@@ -947,7 +947,7 @@
         },
         {
           "japanRank": 25,
-          "worldRank": 837,
+          "worldRank": 843,
           "name": "Ryoma Tada",
           "athleteId": "1120201",
           "points": 550,
@@ -971,7 +971,7 @@
         },
         {
           "japanRank": 26,
-          "worldRank": 920,
+          "worldRank": 929,
           "name": "Kotaro Yamamoto",
           "athleteId": "903054",
           "points": 475,
@@ -988,7 +988,7 @@
         },
         {
           "japanRank": 27,
-          "worldRank": 941,
+          "worldRank": 950,
           "name": "Kai Hanada",
           "athleteId": "1904769",
           "points": 465,
@@ -1012,7 +1012,7 @@
         },
         {
           "japanRank": 28,
-          "worldRank": 943,
+          "worldRank": 952,
           "name": "Mark Yokokawa",
           "athleteId": "1523479",
           "points": 462,
@@ -1036,7 +1036,7 @@
         },
         {
           "japanRank": 29,
-          "worldRank": 952,
+          "worldRank": 961,
           "name": "Takahiro Yamazaki",
           "athleteId": "1917978",
           "points": 450,
@@ -1053,7 +1053,7 @@
         },
         {
           "japanRank": 30,
-          "worldRank": 966,
+          "worldRank": 975,
           "name": "Takuto Ogawa",
           "athleteId": "1088912",
           "points": 439,
@@ -1077,7 +1077,7 @@
         },
         {
           "japanRank": 31,
-          "worldRank": 1002,
+          "worldRank": 1011,
           "name": "Yuto Yamakawa",
           "athleteId": "1498682",
           "points": 410,
@@ -1094,7 +1094,7 @@
         },
         {
           "japanRank": 32,
-          "worldRank": 1076,
+          "worldRank": 1085,
           "name": "Ryoya Takashima",
           "athleteId": "1434231",
           "points": 353,
@@ -1118,7 +1118,7 @@
         },
         {
           "japanRank": 33,
-          "worldRank": 1081,
+          "worldRank": 1090,
           "name": "Rei Kitano",
           "athleteId": "1091012",
           "points": 350,
@@ -1135,7 +1135,7 @@
         },
         {
           "japanRank": 34,
-          "worldRank": 1088,
+          "worldRank": 1097,
           "name": "Shuya Kaneko",
           "athleteId": "1876986",
           "points": 346,
@@ -1159,7 +1159,7 @@
         },
         {
           "japanRank": 35,
-          "worldRank": 1217,
+          "worldRank": 1226,
           "name": "Yosuke Fujii",
           "athleteId": "608870",
           "points": 264,
@@ -1176,7 +1176,7 @@
         },
         {
           "japanRank": 36,
-          "worldRank": 1224,
+          "worldRank": 1233,
           "name": "Shogo Morifuji",
           "athleteId": "1936504",
           "points": 260,
@@ -1193,7 +1193,7 @@
         },
         {
           "japanRank": 37,
-          "worldRank": 1238,
+          "worldRank": 1247,
           "name": "Daichi Furuya",
           "athleteId": "608862",
           "points": 258,
@@ -1210,7 +1210,7 @@
         },
         {
           "japanRank": 38,
-          "worldRank": 1238,
+          "worldRank": 1247,
           "name": "Hayato Takeuchi",
           "athleteId": "906495",
           "points": 258,
@@ -1227,7 +1227,7 @@
         },
         {
           "japanRank": 39,
-          "worldRank": 1366,
+          "worldRank": 1375,
           "name": "Saito Masayuki",
           "athleteId": "1483190",
           "points": 193,
@@ -1251,7 +1251,7 @@
         },
         {
           "japanRank": 40,
-          "worldRank": 1472,
+          "worldRank": 1482,
           "name": "Akinori Tezuka",
           "athleteId": "1876407",
           "points": 145,
@@ -1268,7 +1268,7 @@
         },
         {
           "japanRank": 41,
-          "worldRank": 1474,
+          "worldRank": 1484,
           "name": "RINTO TAJIMA",
           "athleteId": "1919721",
           "points": 141,
@@ -1491,7 +1491,7 @@
         },
         {
           "japanRank": 7,
-          "worldRank": 204,
+          "worldRank": 205,
           "name": "Kahori Aida",
           "athleteId": "1091596",
           "points": 1530,
@@ -1529,7 +1529,7 @@
         },
         {
           "japanRank": 8,
-          "worldRank": 245,
+          "worldRank": 247,
           "name": "Mayu Himoto",
           "athleteId": "1928135",
           "points": 1125,
@@ -1560,7 +1560,7 @@
         },
         {
           "japanRank": 9,
-          "worldRank": 284,
+          "worldRank": 286,
           "name": "Kaede Hayashi",
           "athleteId": "1956612",
           "points": 965,
@@ -1584,7 +1584,7 @@
         },
         {
           "japanRank": 10,
-          "worldRank": 293,
+          "worldRank": 295,
           "name": "Mizuki Yamaguchi",
           "athleteId": "1892396",
           "points": 910,
@@ -1608,7 +1608,7 @@
         },
         {
           "japanRank": 11,
-          "worldRank": 313,
+          "worldRank": 315,
           "name": "Ayana Onozuka",
           "athleteId": "903076",
           "points": 810,
@@ -1625,7 +1625,7 @@
         },
         {
           "japanRank": 12,
-          "worldRank": 345,
+          "worldRank": 347,
           "name": "Takeuchi Yukine",
           "athleteId": "905991",
           "points": 708,
@@ -1942,7 +1942,7 @@
           "name": "Asato Yoshida",
           "athleteId": "904835",
           "points": 1100,
-          "image": "https://liveheats.com/images/f8dc2ef1-4483-4531-866c-efa4fe554fbb.webp",
+          "image": "https://liveheats.com/images/efbf1c86-e94b-4ed6-82b0-83793f76ba05.webp",
           "breakdown": [
             {
               "eventName": "2026 Toyo Tires Arai Qualifier 3*",
@@ -3046,7 +3046,7 @@
         },
         {
           "japanRank": 13,
-          "worldRank": 286,
+          "worldRank": 287,
           "name": "Rio Hanzawa",
           "athleteId": "1089606",
           "points": 190,
