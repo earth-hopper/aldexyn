@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WB7B2VWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>アースホッパー | まだ知らない、最高の雪山へ。全国約50のスキー場を巡るLINEリフト券</title>
+  <meta name="description" content="登録・アプリ不要。全国約50の提携スキー場のリフト券をLINEひとつで買えて、一律20%マイル還元。滑るほど次の雪山がおトクになる旅パスです。">
+  <link rel="canonical" href="https://www.hopper.earth/">
+
+  <!-- OGP / X (Twitter) カード設定 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EARTH HOPPER（アースホッパー）">
+  <meta property="og:title" content="アースホッパー | まだ知らない、最高の雪山へ。">
+  <meta property="og:description" content="登録・アプリ不要。全国約50の提携スキー場のリフト券をLINEひとつで買えて、一律20%マイル還元。">
+  <meta property="og:url" content="https://www.hopper.earth/">
+  <meta property="og:image" content="https://www.hopper.earth/images/ogp.jpg">
+
+  <!-- X（旧Twitter）大きな画像カード設定 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@earth_hopper">
+  <meta name="twitter:title" content="アースホッパー | まだ知らない、最高の雪山へ。">
+  <meta name="twitter:description" content="登録・アプリ不要。全国約50の提携スキー場をLINEひとつで巡り、一律20%マイル還元。">
+  <meta name="twitter:image" content="https://www.hopper.earth/images/ogp.jpg">
+
+  <!-- リソース事前読み込み・フォント最適化 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alpine: '#0B1320',
+            glacier: '#0284C7',
+            glacierBright: '#38BDF8',
+            snow: '#F8FAFC',
+            mist: '#F1F5F9',
+            ink: '#0F172A',
+            slateText: '#334155',
+            line: '#06C755',
+            lineHover: '#05B34C'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+            eng: ['"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { -webkit-tap-highlight-color: transparent; }
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: "palt";
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* カスタムレンジスライダー */
+    input[type="range"].alpine-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      background: #CBD5E1;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"].alpine-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #0284C7;
+      border: 4px solid #FFFFFF;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+      cursor: pointer;
+    }
+    input[type="range"].alpine-slider::-moz-range-thumb {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #0284C7;
+      border: 4px solid #FFFFFF;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+      cursor: pointer;
+    }
+
+    /* ボーディングパスのミシン目 */
+    .ticket-notch {
+      position: relative;
+    }
+    .ticket-notch::before,
+    .ticket-notch::after {
+      content: '';
+      position: absolute;
+      top: -11px;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background-color: #F1F5F9;
+    }
+    .ticket-notch::before { left: -35px; }
+    .ticket-notch::after { right: -35px; }
+
+    /* FAQのデフォルトマーカー非表示（Safari対応） */
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+
+  <!-- 構造化データ（SEO / AI検索最適化） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.hopper.earth/#website",
+        "url": "https://www.hopper.earth/",
+        "name": "アースホッパー",
+        "alternateName": ["EARTH HOPPER", "earth hopper"],
+        "publisher": { "@id": "https://www.hopper.earth/#organization" },
+        "inLanguage": "ja"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.hopper.earth/#organization",
+        "name": "株式会社アースホッパー",
+        "alternateName": "EARTH HOPPER",
+        "url": "https://www.hopper.earth/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.hopper.earth/logo.png"
+        },
+        "sameAs": [
+          "https://lin.ee/zXFhtBh",
+          "https://x.com/earth_hopper",
+          "https://www.instagram.com/earthhopperpass",
+          "https://note.com/earthhopper",
+          "https://prtimes.jp/main/html/searchrlp/company_id/58215"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.hopper.earth/#webpage",
+        "url": "https://www.hopper.earth/",
+        "name": "アースホッパー | まだ知らない、最高の雪山へ。",
+        "description": "登録・アプリ不要。全国約50の提携スキー場のリフト券をLINEひとつで買えて、一律20%マイル還元されるリフト券購入プラットフォーム。",
+        "isPartOf": { "@id": "https://www.hopper.earth/#website" },
+        "about": { "@id": "https://www.hopper.earth/#service" },
+        "inLanguage": "ja"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.hopper.earth/#service",
+        "name": "アースホッパー（EARTH HOPPER）",
+        "serviceType": "スキー場リフト券・アウトドア施設利用券購入プラットフォーム",
+        "provider": { "@id": "https://www.hopper.earth/#organization" },
+        "description": "全国約50の提携スキー場およびアウトドア施設のチケットをLINEで購入・発券できるサービス。スキー場の決済金額は一律20%がマイル還元（一部夏季施設を除く）され、次回以降のチケット購入に1マイル＝1円で利用可能です。",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "description": "登録不要・年会費無料（チケット代金は各施設の当日窓口価格に準拠）"
+        },
+        "areaServed": { "@type": "Country", "name": "JP" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.hopper.earth/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "なぜ当日窓口価格と同じなのに一律20%も還元されるのですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いつも同じスキー場だけでなく、まだ知らない雪山へ足を運ぶきっかけをつくり、日本中のゲレンデを巡る楽しさを広げるためです。各施設につき年2回まで利用できる周遊パスとして提携スキー場と連携することで、一律20%還元を実現しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "チケットの価格はいくらですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "各施設の当日の窓口価格に準拠します。具体的な料金や対象券種はLINE公式アカウントですぐにご確認いただけます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "支払い方法は何が使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "クレジットカード、PayPay、楽天ペイがご利用いただけます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "家族や子供のチケットも一緒に買えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。大人1枚のご購入につき、子供用チケットを2枚まで同時にご購入いただけます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "同じ施設を何度も利用できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "各施設につき、年2回まで利用可能です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "獲得したマイルに有効期限はありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "最終利用日から1年間となります。期間内に再度ご利用いただければ有効期限が延長されます。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="w-full relative overflow-x-hidden font-sans text-ink selection:bg-glacier selection:text-white">
+
+  <!-- 共通SVGシンボル定義 -->
+  <svg class="hidden" aria-hidden="true">
+    <symbol id="icon-line" viewBox="0 0 24 24">
+      <path d="M12 2C6.48 2 2 5.92 2 10.75c0 2.75 1.46 5.2 3.74 6.8-.17 1.15-.63 2.58-1.42 3.63-.21.28-.02.68.33.64 1.68-.19 3.66-.78 4.96-1.57.77.18 1.57.27 2.39.27 5.52 0 10-3.92 10-8.75S17.52 2 12 2z"/>
+    </symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+    </symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+    </symbol>
+  </svg>
+
+  <!-- =====================================================================
+       HEADER：最上部は完全透過、スクロール時は白のすりガラスに遷移
+  ====================================================================== -->
+  <header id="site-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 h-16 md:h-20 flex justify-between items-center">
+      <a href="/" class="flex items-center transition-opacity hover:opacity-85">
+        <img id="header-logo" src="logo.png" alt="EARTH HOPPER" width="180" height="44" decoding="async" class="h-8 sm:h-9 md:h-11 w-auto object-contain drop-shadow-[0_1px_12px_rgba(255,255,255,0.65)] transition-all duration-300">
+      </a>
+
+      <nav id="header-nav" aria-label="メインナビゲーション" class="hidden md:flex items-center gap-7 lg:gap-8 text-sm font-bold tracking-wider text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)] transition-colors duration-300">
+        <a href="#fields" class="hover:opacity-75 transition-opacity">提携スキー場</a>
+        <a href="#mileage" class="hover:opacity-75 transition-opacity">一律20%還元</a>
+        <a href="#simulator" class="hover:opacity-75 transition-opacity">おトク額計算</a>
+        <a href="#how-to-use" class="hover:opacity-75 transition-opacity">使い方</a>
+        <a href="#faq" class="hover:opacity-75 transition-opacity">よくある質問</a>
+      </nav>
+
+      <div class="flex items-center">
+        <a href="https://lin.ee/zXFhtBh" target="_blank" rel="noopener noreferrer"
+           class="py-2.5 px-4 sm:px-5 rounded-full bg-line hover:bg-lineHover text-white text-xs sm:text-sm font-black inline-flex items-center gap-2 shadow-[0_6px_20px_rgba(6,199,85,0.35)] transition-transform active:scale-95">
+          <svg class="w-4 h-4 fill-white shrink-0" aria-hidden="true"><use href="#icon-line"></use></svg>
+          <span>LINEで始める</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         1. HERO：直感的に価値が伝わる最小限のコピー
+    ====================================================================== -->
+    <section class="relative min-h-[100svh] flex items-end md:items-center overflow-hidden bg-alpine text-white">
+      <div class="absolute inset-0 w-full h-full z-0">
+        <video src="hero.mp4" autoplay loop muted playsinline preload="metadata" aria-hidden="true" class="w-full h-full object-cover"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-alpine via-alpine/55 to-alpine/45 md:bg-gradient-to-r md:from-alpine/90 md:via-alpine/50 md:to-transparent z-10"></div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 relative z-20 w-full pt-24 pb-10 sm:pb-14 md:py-24">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/20 mb-4 sm:mb-5">
+            <span class="w-2 h-2 rounded-full bg-glacierBright animate-pulse"></span>
+            <span class="font-eng text-[11px] sm:text-xs font-bold tracking-[0.16em] text-white uppercase">
+              EARTH HOPPER
+            </span>
+          </div>
+
+          <h1 class="text-[32px] sm:text-5xl md:text-[58px] font-black text-white leading-[1.2] tracking-tight mb-4 sm:mb-5">
+            まだ知らない、<br>
+            最高の雪山へ。<br>
+            <span class="text-glacierBright">日本中をホッピング。</span>
+          </h1>
+
+          <p class="text-[15px] sm:text-lg font-normal text-white/95 leading-[1.7] max-w-xl mb-6 sm:mb-7">
+            登録・アプリ不要。全国約50の提携スキー場のリフト券をLINEで買えて、<strong class="text-white font-black">一律20%マイル還元</strong>。
+          </p>
+
+          <!-- 初回特典 -->
+          <p class="text-xs sm:text-sm text-white/90 font-medium mb-3.5 flex items-center gap-2">
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-glacierBright shrink-0"></span>
+            <span>はじめての方へ｜<strong class="text-white font-bold">初回リフト券 ¥500 OFF</strong>（500マイル進呈）</span>
+          </p>
+
+          <!-- アクション導線 -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mb-8 sm:mb-10">
+            <a href="https://lin.ee/zXFhtBh" target="_blank" rel="noopener noreferrer"
+               class="py-4 px-8 rounded-full bg-line hover:bg-lineHover text-white font-black text-base sm:text-[17px] inline-flex items-center justify-center gap-2.5 shadow-[0_14px_34px_rgba(6,199,85,0.4)] transition-transform active:scale-95">
+              <svg class="w-5 h-5 fill-white shrink-0" aria-hidden="true"><use href="#icon-line"></use></svg>
+              <span>LINEでスキー場を見る</span>
+            </a>
+
+            <a href="#simulator"
+               class="py-4 px-7 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/30 text-white font-bold text-base inline-flex items-center justify-center transition-colors">
+              <span>おトク額を計算する</span>
+            </a>
+          </div>
+
+          <!-- 3つの事実 -->
+          <div class="grid grid-cols-3 gap-2 sm:gap-6 pt-5 border-t border-white/25 max-w-xl">
+            <div>
+              <p class="text-[11px] sm:text-xs text-white/75 mb-0.5">ご利用手続き</p>
+              <p class="text-[17px] sm:text-2xl font-black text-white whitespace-nowrap">登録不要</p>
+            </div>
+            <div>
+              <p class="text-[11px] sm:text-xs text-white/75 mb-0.5">提携ゲレンデ</p>
+              <p class="text-[17px] sm:text-2xl font-black text-white whitespace-nowrap">約50施設</p>
+            </div>
+            <div>
+              <p class="text-[11px] sm:text-xs text-white/75 mb-0.5">スキー場還元</p>
+              <p class="text-[17px] sm:text-2xl font-black text-glacierBright whitespace-nowrap">一律20%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2. PARTNER RESORTS：スマホでも8施設すべて一目で確認できるグリッド
+    ====================================================================== -->
+    <section id="fields" class="py-14 sm:py-20 md:py-24 bg-white border-b border-slate-200/80 reveal">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-8 sm:mb-10">
+          <div class="lg:col-span-7">
+            <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-2">PARTNER RESORTS</p>
+            <h2 class="text-[26px] sm:text-3xl md:text-4xl font-black text-ink leading-[1.3] tracking-tight mb-2.5">
+              いつものゲレンデも、<br class="sm:hidden">まだ知らないゲレンデも。
+            </h2>
+            <p class="text-[15px] sm:text-base text-slateText leading-relaxed">
+              全国約50の提携スキー場を1つのLINEで。
+            </p>
+          </div>
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl overflow-hidden aspect-[21/9] sm:aspect-[16/7] bg-slate-200">
+              <img src="/images/snow.jpeg" alt="全国約50の提携スキー場" width="800" height="350" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-alpine/75 via-alpine/20 to-transparent"></div>
+              <p class="absolute bottom-3 left-4 right-4 text-xs sm:text-sm font-bold text-white flex items-center justify-between">
+                <span>ALL OVER JAPAN</span>
+                <span class="text-glacierBright font-eng font-black">20% MILEAGE</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 全画面幅で8施設が一目で見えるグリッド（スマホ2列×4段 / PC4列×2段） -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 border-t border-l border-slate-200">
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">岩手県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">八幡平リゾート パノラマ・下倉</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">秋田県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">たざわ湖スキー場</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">群馬県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">ホワイトワールド尾瀬岩鞍</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">群馬県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">川場スキー場</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">新潟県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">舞子スノーリゾート</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">新潟県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">アライマウンテンリゾート</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">長野県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">黒姫高原スノーパーク</p>
+          </div>
+
+          <div class="p-3.5 sm:p-4 border-r border-b border-slate-200">
+            <span class="text-[11px] font-bold text-glacier block mb-0.5">長野県</span>
+            <p class="text-[13px] sm:text-[15px] font-black text-ink leading-snug">戸隠スキー場</p>
+          </div>
+        </div>
+
+        <!-- 注釈とLINE導線 -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-5">
+          <p class="text-xs text-slate-500">
+            ※全国約50の提携スキー場からの一部抜粋です。全一覧はLINEで確認できます。
+          </p>
+          <a href="https://lin.ee/zXFhtBh" target="_blank" rel="noopener noreferrer"
+             class="w-full sm:w-auto py-3.5 px-6 rounded-full bg-line hover:bg-lineHover text-white font-black text-sm inline-flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-95 shrink-0">
+            <svg class="w-4 h-4 fill-white shrink-0" aria-hidden="true"><use href="#icon-line"></use></svg>
+            <span>LINEで対象スキー場を見る</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. HOPPING MILEAGE：シンプルに仕組みと理由だけを伝える
+    ====================================================================== -->
+    <section id="mileage" class="py-16 sm:py-24 md:py-28 bg-mist border-b border-slate-200/80 reveal">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-3xl mb-10 sm:mb-12">
+          <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-2">HOPPING MILEAGE</p>
+          <h2 class="text-[28px] sm:text-4xl font-black text-ink mb-4 leading-[1.3] tracking-tight">
+            スキー場は<span class="text-glacier">一律20%還元</span>。<br>
+            次の雪山が、近くなる。
+          </h2>
+          <p class="text-[15px] sm:text-lg text-slateText leading-[1.75]">
+            チケット価格は当日窓口と同じ。1枚から買えて、<strong class="text-ink font-black">購入額の20%がマイル還元</strong>。「1マイル＝1円」で次回以降のリフト券に使えます。
+          </p>
+          <p class="text-xs sm:text-sm text-slate-500 mt-2">
+            ※一部夏季施設は20%未満となる場合があります。
+          </p>
+        </div>
+
+        <!-- ボーディングパス（リフト券）風の3ステップ -->
+        <div class="grid md:grid-cols-3 gap-5 sm:gap-6 mb-12 sm:mb-14">
+          <!-- TICKET 1 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold text-slate-500 mb-3">
+                <span class="font-eng tracking-wider">TRIP 01 / 貯める</span>
+                <span>窓口定価と同額</span>
+              </div>
+              <h3 class="font-black text-lg sm:text-xl text-ink mb-4">1つ目の山で滑って<br>一律20%マイル獲得</h3>
+              <div class="flex justify-between text-sm sm:text-base text-slateText">
+                <span>リフト1日券（例）</span>
+                <span class="font-eng font-bold text-ink">¥6,000</span>
+              </div>
+            </div>
+            <div class="ticket-notch mt-5 pt-4 border-t border-dashed border-slate-300">
+              <div class="flex justify-between items-baseline">
+                <span class="text-xs sm:text-sm font-bold text-glacier">獲得マイル（20%）</span>
+                <span class="font-eng font-black text-2xl sm:text-3xl text-glacier">+1,200 M</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TICKET 2 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold text-slate-500 mb-3">
+                <span class="font-eng tracking-wider">TRIP 02 / 使う</span>
+                <span>どの提携施設でもOK</span>
+              </div>
+              <h3 class="font-black text-lg sm:text-xl text-ink mb-4">貯まったマイルで<br>次の新しい山へ</h3>
+              <div class="space-y-1.5 text-sm sm:text-base">
+                <div class="flex justify-between text-slateText">
+                  <span>次のスキー場（例）</span>
+                  <span class="font-eng font-bold text-ink">¥6,000</span>
+                </div>
+                <div class="flex justify-between text-glacier font-bold">
+                  <span>マイルを利用</span>
+                  <span class="font-eng font-bold">-1,200 M</span>
+                </div>
+              </div>
+            </div>
+            <div class="ticket-notch mt-5 pt-4 border-t border-dashed border-slate-300">
+              <div class="flex justify-between items-baseline">
+                <span class="text-xs sm:text-sm font-bold text-ink">お支払い額</span>
+                <span class="font-eng font-black text-2xl sm:text-3xl text-ink">¥4,800</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TICKET 3 -->
+          <div class="bg-alpine text-white rounded-2xl p-6 sm:p-7 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold text-white/70 mb-3">
+                <span class="font-eng tracking-wider">TRIP 03 / さらに貯まる</span>
+                <span class="text-glacierBright">エンドレス還元</span>
+              </div>
+              <h3 class="font-black text-lg sm:text-xl text-white mb-4">割引後のお支払いにも<br>再び20%マイル還元</h3>
+              <div class="flex justify-between text-sm sm:text-base text-white/80">
+                <span>割引後の決済額</span>
+                <span class="font-eng font-bold text-white">¥4,800</span>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-dashed border-white/25">
+              <div class="flex justify-between items-baseline">
+                <span class="text-xs sm:text-sm font-bold text-glacierBright">さらに獲得（20%）</span>
+                <span class="font-eng font-black text-2xl sm:text-3xl text-glacierBright">+960 M</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 大義を強調した理由づけブロック -->
+        <div class="pt-8 border-t border-slate-300/80">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-10">
+            <div class="shrink-0">
+              <span class="font-eng text-xs font-black tracking-[0.18em] text-glacier uppercase block mb-1.5">
+                OUR MISSION
+              </span>
+              <h3 class="text-xl sm:text-2xl font-black text-ink leading-snug">
+                なぜ窓口と同じ価格で<br>20%も還元できるのか？
+              </h3>
+            </div>
+            <div class="md:border-l md:border-slate-300 md:pl-10">
+              <p class="text-[15px] sm:text-[17px] text-slateText leading-[1.8]">
+                私たちが目指すのは、<strong class="text-ink font-black">「まだ知らない雪山と出会い、日本中のゲレンデを旅する楽しさ」</strong>を広げること。各施設年2回までの周遊パスとして提携スキー場と連携することで、一律20%還元を実現しています。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. MILEAGE SIMULATOR：初期値3回・簡潔な表示
+    ====================================================================== -->
+    <section id="simulator" class="py-16 sm:py-24 md:py-28 bg-white border-b border-slate-200/80 reveal">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-10 sm:mb-12">
+          <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-2">MILEAGE SIMULATOR</p>
+          <h2 class="text-[28px] sm:text-4xl font-black text-ink mb-3 leading-[1.3] tracking-tight">
+            今シーズン、<br class="sm:hidden">いくらおトクになる？
+          </h2>
+          <p class="text-[15px] sm:text-lg text-slateText leading-[1.75]">
+            滑走回数とリフト券代を選ぶだけで、貯まるマイルの目安がすぐにわかります。
+          </p>
+        </div>
+
+        <div class="bg-snow rounded-3xl border border-slate-200 shadow-[0_12px_40px_rgba(15,23,42,0.05)] overflow-hidden">
+          <div class="grid lg:grid-cols-12">
+            <!-- 左側：コントロールパネル -->
+            <div class="lg:col-span-6 p-6 sm:p-9 border-b lg:border-b-0 lg:border-r border-slate-200 flex flex-col justify-between space-y-7">
+              <!-- 入力1：滑走回数（初期値：3回） -->
+              <div>
+                <div class="flex items-baseline justify-between mb-3">
+                  <label for="sim-trips" class="text-sm sm:text-base font-black text-ink">今シーズンの滑走回数</label>
+                  <div class="text-right">
+                    <span id="sim-trips-val" class="font-eng text-3xl sm:text-4xl font-black text-glacier">3</span>
+                    <span class="text-sm sm:text-base font-bold text-ink ml-1">回</span>
+                  </div>
+                </div>
+                <input id="sim-trips" type="range" min="1" max="15" value="3" class="alpine-slider mb-4">
+                <div class="grid grid-cols-5 gap-1.5 sm:gap-2">
+                  <button type="button" data-trips="2" class="preset-trip py-2 rounded-lg text-xs sm:text-sm font-bold border border-slate-200 bg-white hover:border-glacier text-slateText transition-colors">2回</button>
+                  <button type="button" data-trips="3" class="preset-trip py-2 rounded-lg text-xs sm:text-sm font-bold border border-glacier bg-glacier/10 text-glacier transition-colors">3回</button>
+                  <button type="button" data-trips="4" class="preset-trip py-2 rounded-lg text-xs sm:text-sm font-bold border border-slate-200 bg-white hover:border-glacier text-slateText transition-colors">4回</button>
+                  <button type="button" data-trips="6" class="preset-trip py-2 rounded-lg text-xs sm:text-sm font-bold border border-slate-200 bg-white hover:border-glacier text-slateText transition-colors">6回</button>
+                  <button type="button" data-trips="10" class="preset-trip py-2 rounded-lg text-xs sm:text-sm font-bold border border-slate-200 bg-white hover:border-glacier text-slateText transition-colors">10回</button>
+                </div>
+              </div>
+
+              <!-- 入力2：平均リフト券代 -->
+              <div>
+                <div class="flex items-baseline justify-between mb-3">
+                  <label for="sim-price" class="text-sm sm:text-base font-black text-ink">1回あたりのリフト券代</label>
+                  <div class="text-right">
+                    <span class="font-eng text-sm sm:text-base font-bold text-slateText mr-0.5">¥</span>
+                    <span id="sim-price-val" class="font-eng text-3xl sm:text-4xl font-black text-ink">6,000</span>
+                  </div>
+                </div>
+                <input id="sim-price" type="range" min="4000" max="9000" step="500" value="6000" class="alpine-slider mb-4">
+                <div class="grid grid-cols-4 gap-1.5 sm:gap-2">
+                  <button type="button" data-price="5000" class="preset-price py-2 rounded-lg text-xs sm:text-sm font-bold border border-slate-200 bg-white hover:border-glacier text-slateText transition-colors">¥5,000</button>
+                  <button type="button" data-price="6000" class="preset-price py-2 rounded-lg text-xs sm:text-sm font-bold border border-glacier bg-glacier/10 text-glacier transition-colors">¥6,000</button>
+                  <button type="button" data-price="7000" class="preset-price py-2 rounded-lg text-xs sm:text-sm font-bold border border-slate-200 bg-white hover:border-glacier text-slateText transition-colors">¥7,000</button>
+                  <button type="button" data-price="8000" class="preset-price py-2 rounded-lg text-xs sm:text-sm font-bold border border-slate-200 bg-white hover:border-glacier text-slateText transition-colors">¥8,000</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 右側：シミュレーション結果 -->
+            <div class="lg:col-span-6 p-6 sm:p-9 bg-alpine text-white flex flex-col justify-between">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-glacier/25 border border-glacierBright/30 text-glacierBright text-xs font-bold mb-4">
+                  <span>SIMULATION RESULT</span>
+                </div>
+
+                <div class="mb-6">
+                  <p class="text-xs sm:text-sm text-white/80 font-bold mb-1">累計獲得マイル（20%還元）</p>
+                  <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                    <span id="sim-earned-miles" class="font-eng text-4xl sm:text-5xl font-black text-glacierBright tracking-tight">3,600 M</span>
+                    <span id="sim-yen-equiv" class="text-sm sm:text-base font-bold text-white/90">（3,600円分相当）</span>
+                  </div>
+                </div>
+
+                <p class="text-xs sm:text-sm leading-relaxed text-white/85">
+                    マイルを利用せずに購入した場合の累計獲得マイルの目安です（1マイル＝1円としていつでも利用可能）。<br>さらに異なるスキー場やエリアを巡ると、<strong class="text-glacierBright">最大+9,500Mのミッションボーナス</strong>も狙えます。
+                </p>
+              </div>
+
+              <div class="mt-7">
+                <a href="https://lin.ee/zXFhtBh" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-4 px-6 rounded-full bg-line hover:bg-lineHover text-white font-black text-base inline-flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95">
+                  <span>LINEでスキー場を見る</span>
+                  <svg class="w-4 h-4 fill-none stroke-current" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. HOW IT WORKS：LINEひとつで完結する手軽さ
+    ====================================================================== -->
+    <section id="how-to-use" class="py-16 sm:py-24 md:py-28 bg-snow border-b border-slate-200/80 reveal">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-10 sm:mb-14">
+          <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-2">SMART ACCESS</p>
+          <h2 class="text-[28px] sm:text-4xl font-black text-ink mb-4 leading-[1.3] tracking-tight">
+            LINEひとつで、<br class="sm:hidden">身軽にゲレンデへ。
+          </h2>
+          <p class="text-[15px] sm:text-lg text-slateText leading-[1.75]">
+            いつものLINEから買って、現地の自動発券機で受け取るだけです。
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 sm:gap-10">
+          <div class="pt-5 border-t-2 border-glacier">
+            <p class="font-eng text-xs font-extrabold tracking-widest text-glacier mb-2.5">STEP 01</p>
+            <h3 class="font-black text-lg sm:text-xl text-ink mb-2">LINEでチケット購入</h3>
+            <p class="text-[15px] sm:text-base text-slateText leading-[1.75]">
+              公式LINEからスキー場を選び、クレジットカード・PayPay・楽天ペイで決済。
+            </p>
+          </div>
+
+          <div class="pt-5 border-t-2 border-glacier">
+            <p class="font-eng text-xs font-extrabold tracking-widest text-glacier mb-2.5">STEP 02</p>
+            <h3 class="font-black text-lg sm:text-xl text-ink mb-2">現地でQRコード発券</h3>
+            <p class="text-[15px] sm:text-base text-slateText leading-[1.75]">
+              LINEに届いたQRコードを、現地の自動発券機または窓口にかざすだけ。
+            </p>
+          </div>
+
+          <div class="pt-5 border-t-2 border-alpine">
+            <p class="font-eng text-xs font-extrabold tracking-widest text-ink mb-2.5">STEP 03</p>
+            <h3 class="font-black text-lg sm:text-xl text-ink mb-2">そのままリフトへ直行</h3>
+            <p class="text-[15px] sm:text-base text-slateText leading-[1.75]">
+              リフト券を受け取ったら滑走スタート。20%のマイルも自動で付与されます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. HOPPING MISSIONS：ボーナスミッション
+    ====================================================================== -->
+    <section class="py-14 sm:py-20 bg-white border-b border-slate-200/80 reveal">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="mb-8">
+          <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-1.5">HOPPING MISSIONS</p>
+          <h3 class="text-xl sm:text-2xl font-black text-ink">巡るほど貯まるボーナスミッション</h3>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-7 pt-6 border-t border-slate-200">
+          <div>
+            <p class="font-eng text-xs sm:text-sm font-black text-glacier mb-1">MAX +5,000 M</p>
+            <h4 class="font-black text-base sm:text-lg text-ink mb-1">プロホッパー</h4>
+            <p class="text-xs sm:text-sm text-slateText leading-relaxed">滑走回数に応じてボーナス獲得。</p>
+          </div>
+          <div>
+            <p class="font-eng text-xs sm:text-sm font-black text-glacier mb-1">MAX +1,500 M</p>
+            <h4 class="font-black text-base sm:text-lg text-ink mb-1">エリアホッパー</h4>
+            <p class="text-xs sm:text-sm text-slateText leading-relaxed">各地のエリアを巡ってボーナス達成。</p>
+          </div>
+          <div>
+            <p class="font-eng text-xs sm:text-sm font-black text-glacier mb-1">MAX +1,500 M</p>
+            <h4 class="font-black text-base sm:text-lg text-ink mb-1">ノマドホッパー</h4>
+            <p class="text-xs sm:text-sm text-slateText leading-relaxed">平日のゲレンデ利用で追加獲得。</p>
+          </div>
+          <div>
+            <p class="font-eng text-xs sm:text-sm font-black text-glacier mb-1">MAX +1,500 M</p>
+            <h4 class="font-black text-base sm:text-lg text-ink mb-1">カテゴリホッパー</h4>
+            <p class="text-xs sm:text-sm text-slateText leading-relaxed">夏アクティビティ利用で追加獲得。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. FAQ
+    ====================================================================== -->
+    <section id="faq" class="py-16 sm:py-24 md:py-28 bg-snow reveal">
+      <div class="max-w-3xl mx-auto px-5 sm:px-8">
+        <div class="mb-10 sm:mb-12">
+          <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-2">Q&amp;A</p>
+          <h2 class="text-[28px] sm:text-4xl font-black text-ink tracking-tight">
+            よくあるご質問
+          </h2>
+        </div>
+
+        <div class="divide-y divide-slate-200 border-y border-slate-200">
+          <details class="group py-5 sm:py-6" open>
+            <summary class="flex justify-between items-center font-bold cursor-pointer list-none gap-4">
+              <span class="text-[15px] sm:text-lg text-ink">なぜ窓口価格と同じなのに一律20%も還元されるのですか？</span>
+              <span class="transition-transform duration-300 group-open:rotate-180 text-slate-400 shrink-0">
+                <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+              </span>
+            </summary>
+            <p class="mt-3 text-[15px] sm:text-base text-slateText leading-[1.8]">
+              いつも同じスキー場だけでなく、まだ知らない雪山へ足を運ぶきっかけをつくり、日本中のゲレンデを巡る楽しさを広げるためです。各施設につき年2回まで利用できる周遊パスとして提携スキー場と連携することで、一律20%還元を実現しています。
+            </p>
+          </details>
+
+          <details class="group py-5 sm:py-6">
+            <summary class="flex justify-between items-center font-bold cursor-pointer list-none gap-4">
+              <span class="text-[15px] sm:text-lg text-ink">チケットの価格はいくらですか？</span>
+              <span class="transition-transform duration-300 group-open:rotate-180 text-slate-400 shrink-0">
+                <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+              </span>
+            </summary>
+            <p class="mt-3 text-[15px] sm:text-base text-slateText leading-[1.8]">
+              各施設の当日の窓口価格に準拠します。具体的な料金や対象券種はLINE公式アカウントですぐにご確認いただけます。
+            </p>
+          </details>
+
+          <details class="group py-5 sm:py-6">
+            <summary class="flex justify-between items-center font-bold cursor-pointer list-none gap-4">
+              <span class="text-[15px] sm:text-lg text-ink">支払い方法は何が使えますか？</span>
+              <span class="transition-transform duration-300 group-open:rotate-180 text-slate-400 shrink-0">
+                <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+              </span>
+            </summary>
+            <p class="mt-3 text-[15px] sm:text-base text-slateText leading-[1.8]">
+              クレジットカード、PayPay、楽天ペイがご利用いただけます。
+            </p>
+          </details>
+
+          <details class="group py-5 sm:py-6">
+            <summary class="flex justify-between items-center font-bold cursor-pointer list-none gap-4">
+              <span class="text-[15px] sm:text-lg text-ink">家族や子供のチケットも一緒に買えますか？</span>
+              <span class="transition-transform duration-300 group-open:rotate-180 text-slate-400 shrink-0">
+                <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+              </span>
+            </summary>
+            <p class="mt-3 text-[15px] sm:text-base text-slateText leading-[1.8]">
+              はい。大人1枚のご購入につき、子供用チケットを2枚まで同時にご購入いただけます。
+            </p>
+          </details>
+
+          <details class="group py-5 sm:py-6">
+            <summary class="flex justify-between items-center font-bold cursor-pointer list-none gap-4">
+              <span class="text-[15px] sm:text-lg text-ink">同じ施設を何度も利用できますか？</span>
+              <span class="transition-transform duration-300 group-open:rotate-180 text-slate-400 shrink-0">
+                <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+              </span>
+            </summary>
+            <p class="mt-3 text-[15px] sm:text-base text-slateText leading-[1.8]">
+              各施設につき、年2回まで利用可能です。
+            </p>
+          </details>
+
+          <details class="group py-5 sm:py-6">
+            <summary class="flex justify-between items-center font-bold cursor-pointer list-none gap-4">
+              <span class="text-[15px] sm:text-lg text-ink">獲得したマイルに有効期限はありますか？</span>
+              <span class="transition-transform duration-300 group-open:rotate-180 text-slate-400 shrink-0">
+                <svg class="w-5 h-5 fill-none stroke-current" stroke-width="2" aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+              </span>
+            </summary>
+            <p class="mt-3 text-[15px] sm:text-base text-slateText leading-[1.8]">
+              最終利用日から1年間となります。期間内に再度ご利用いただければ有効期限が延長されます。
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. CLOSING
+    ====================================================================== -->
+    <section class="py-16 sm:py-24 md:py-28 bg-alpine text-white text-center reveal">
+      <div class="max-w-2xl mx-auto px-5 sm:px-8">
+        <p class="font-eng text-xs font-bold tracking-[0.24em] text-glacierBright uppercase mb-3">START YOUR NEXT JOURNEY</p>
+        <h2 class="text-[30px] sm:text-4xl font-black mb-4 leading-[1.3] tracking-tight">
+          次の週末は、<br>
+          どの山を滑ろうか。
+        </h2>
+        <p class="text-[15px] sm:text-lg text-white/80 leading-[1.75] mb-8">
+          まずはLINEで提携スキー場やチケット料金をチェックしてみてください。
+        </p>
+        <div class="flex justify-center">
+          <a href="https://lin.ee/zXFhtBh" target="_blank" rel="noopener noreferrer"
+             class="w-full sm:w-auto py-4 px-10 rounded-full bg-line hover:bg-lineHover text-white font-black text-base sm:text-[17px] inline-flex items-center justify-center gap-2.5 shadow-[0_14px_34px_rgba(6,199,85,0.4)] transition-transform active:scale-95">
+            <svg class="w-5 h-5 fill-white shrink-0" aria-hidden="true"><use href="#icon-line"></use></svg>
+            <span>LINEでスキー場を見る</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FLOATING DOCK（閲覧月末まで自動更新・初回限定500円分GET）
+  ====================================================================== -->
+  <div id="sticky-cta" class="fixed bottom-4 md:bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-[420px] z-50 translate-y-24 opacity-0 pointer-events-none transition-all duration-500 ease-out">
+    <a href="https://lin.ee/zXFhtBh" target="_blank" rel="noopener noreferrer"
+       class="relative w-full py-3.5 px-4 sm:px-5 rounded-2xl bg-alpine/95 hover:bg-alpine backdrop-blur-xl border border-glacierBright/40 text-white shadow-[0_16px_40px_rgba(11,19,32,0.55)] flex items-center justify-between gap-3 transition-transform active:scale-[0.98] overflow-hidden">
+
+      <div class="absolute -right-8 -top-8 w-28 h-28 bg-glacierBright/15 rounded-full blur-2xl pointer-events-none"></div>
+
+      <div class="flex items-center gap-3 min-w-0 relative z-10">
+        <span class="w-10 h-10 rounded-xl bg-line flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(6,199,85,0.45)]">
+          <svg class="w-5 h-5 fill-white" aria-hidden="true"><use href="#icon-line"></use></svg>
+        </span>
+
+        <div class="flex flex-col min-w-0">
+          <div class="flex items-center gap-1.5 mb-0.5">
+            <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-glacierBright/20 border border-glacierBright/45 text-glacierBright text-[10px] font-black tracking-wide leading-none shrink-0">
+              <span class="w-1.5 h-1.5 rounded-full bg-glacierBright animate-pulse"></span>
+              <span id="campaign-deadline">今月末まで</span>
+            </span>
+            <span class="text-[11px] font-bold text-white/95 truncate">
+              初回限定 <strong class="text-glacierBright font-eng font-black text-xs">500</strong>円分GET
+            </span>
+          </div>
+
+          <span class="text-sm sm:text-[15px] font-black leading-tight tracking-tight truncate">
+            LINEですぐ受け取る（無料）
+          </span>
+        </div>
+      </div>
+
+      <svg class="w-5 h-5 text-glacierBright fill-none stroke-current shrink-0 relative z-10" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+  <footer class="bg-white border-t border-slate-200 pt-12 pb-32 md:pb-24 relative z-10 w-full">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+      <div class="flex flex-col items-center md:items-start text-center md:text-left">
+        <img src="logo.png" alt="EARTH HOPPER" width="180" height="44" loading="lazy" decoding="async" class="h-9 md:h-11 w-auto object-contain mb-3 grayscale opacity-75">
+        <p class="text-sm font-bold text-slateText">日本中をあなたのホームゲレンデに</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center gap-6 sm:gap-8">
+        <nav aria-label="フッターナビゲーション" class="flex flex-wrap justify-center items-center gap-6 text-sm font-bold text-slateText">
+          <a href="https://prtimes.jp/main/html/searchrlp/company_id/58215" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">お知らせ</a>
+          <a href="https://note.com/earthhopper" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">ブログ</a>
+          <a href="terms.html" class="hover:text-ink transition-colors">利用規約</a>
+          <a href="company.html" class="hover:text-ink transition-colors">運営会社</a>
+        </nav>
+
+        <div class="flex items-center gap-3 sm:pl-6 sm:border-l sm:border-slate-200">
+          <a href="https://x.com/earth_hopper" target="_blank" rel="noopener noreferrer" aria-label="公式X（旧Twitter）"
+             class="w-10 h-10 rounded-full bg-snow border border-slate-200 flex items-center justify-center text-slateText hover:text-ink hover:border-slate-300 transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/earthhopperpass" target="_blank" rel="noopener noreferrer" aria-label="公式Instagram"
+             class="w-10 h-10 rounded-full bg-snow border border-slate-200 flex items-center justify-center text-slateText hover:text-ink hover:border-slate-300 transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // 0. キャンペーン期限の動的設定（閲覧日を含む月の月末日まで自動算出）
+      const deadlineEl = document.getElementById('campaign-deadline');
+      if (deadlineEl) {
+        const now = new Date();
+        const endOfMonth = new Date(now.getFullYear(), now.getMonth() + 1, 0);
+        const weekdays = ['日', '月', '火', '水', '木', '金', '土'];
+        const month = endOfMonth.getMonth() + 1;
+        const day = endOfMonth.getDate();
+        const weekday = weekdays[endOfMonth.getDay()];
+        deadlineEl.textContent = `${month}/${day}(${weekday})まで`;
+      }
+
+      // 1. スクロールアニメーション
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      // 2. ヘッダー＆フローティングCTA制御
+      const header = document.getElementById('site-header');
+      const headerLogo = document.getElementById('header-logo');
+      const headerNav = document.getElementById('header-nav');
+      const stickyCta = document.getElementById('sticky-cta');
+      let lastScroll = 0;
+      let ticking = false;
+
+      function handleScroll() {
+        const y = window.scrollY;
+
+        if (stickyCta) {
+          if (y > 460) {
+            stickyCta.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+            stickyCta.classList.add('translate-y-0', 'opacity-100', 'pointer-events-auto');
+          } else {
+            stickyCta.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+            stickyCta.classList.remove('translate-y-0', 'opacity-100', 'pointer-events-auto');
+          }
+        }
+
+        if (header && headerLogo && headerNav) {
+          if (y > 60) {
+            header.classList.add('bg-white/95', 'backdrop-blur-md', 'border-b', 'border-slate-200/80', 'shadow-sm');
+            headerLogo.classList.remove('drop-shadow-[0_1px_12px_rgba(255,255,255,0.65)]');
+            headerNav.classList.remove('text-white', 'drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]');
+            headerNav.classList.add('text-ink');
+          } else {
+            header.classList.remove('bg-white/95', 'backdrop-blur-md', 'border-b', 'border-slate-200/80', 'shadow-sm');
+            headerLogo.classList.add('drop-shadow-[0_1px_12px_rgba(255,255,255,0.65)]');
+            headerNav.classList.add('text-white', 'drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]');
+            headerNav.classList.remove('text-ink');
+          }
+
+          if (y > 240 && y > lastScroll) {
+            header.classList.add('-translate-y-full');
+          } else {
+            header.classList.remove('-translate-y-full');
+          }
+        }
+        lastScroll = y;
+        ticking = false;
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(handleScroll);
+          ticking = true;
+        }
+      }, { passive: true });
+
+      // 3. マイル還元シミュレーター
+      const tripsInput = document.getElementById('sim-trips');
+      const priceInput = document.getElementById('sim-price');
+      const tripsValEl = document.getElementById('sim-trips-val');
+      const priceValEl = document.getElementById('sim-price-val');
+      const earnedMilesEl = document.getElementById('sim-earned-miles');
+      const yenEquivEl = document.getElementById('sim-yen-equiv');
+      const regularTotalEl = document.getElementById('sim-regular-total');
+      const netCostEl = document.getElementById('sim-net-cost');
+      const tripPresetBtns = document.querySelectorAll('.preset-trip');
+      const pricePresetBtns = document.querySelectorAll('.preset-price');
+
+      if (tripsInput && priceInput) {
+        const BASE_BTN_CLASS = 'py-2 rounded-lg text-xs sm:text-sm font-bold border transition-colors';
+        const ACTIVE_BTN_CLASS = `${BASE_BTN_CLASS} border-glacier bg-glacier/10 text-glacier`;
+        const INACTIVE_BTN_CLASS = `${BASE_BTN_CLASS} border-slate-200 bg-white hover:border-glacier text-slateText`;
+
+        function updateSimulator() {
+          const trips = Math.min(15, Math.max(1, parseInt(tripsInput.value, 10) || 3));
+          const unitPrice = Math.min(9000, Math.max(4000, parseInt(priceInput.value, 10) || 6000));
+
+          if (tripsValEl) tripsValEl.textContent = String(trips);
+          if (priceValEl) priceValEl.textContent = unitPrice.toLocaleString();
+
+          tripPresetBtns.forEach(btn => {
+            const isActive = parseInt(btn.dataset.trips, 10) === trips;
+            btn.className = `preset-trip ${isActive ? ACTIVE_BTN_CLASS : INACTIVE_BTN_CLASS}`;
+          });
+
+          pricePresetBtns.forEach(btn => {
+            const isActive = parseInt(btn.dataset.price, 10) === unitPrice;
+            btn.className = `preset-price ${isActive ? ACTIVE_BTN_CLASS : INACTIVE_BTN_CLASS}`;
+          });
+
+          const totalSpend = trips * unitPrice;
+          const earnedMiles = Math.floor(totalSpend * 0.20);
+          const netCost = totalSpend - earnedMiles;
+
+          if (regularTotalEl) regularTotalEl.textContent = `¥${totalSpend.toLocaleString()}`;
+          if (earnedMilesEl) earnedMilesEl.textContent = `${earnedMiles.toLocaleString()} M`;
+          if (yenEquivEl) yenEquivEl.textContent = `（${earnedMiles.toLocaleString()}円分相当）`;
+          if (netCostEl) netCostEl.textContent = `¥${netCost.toLocaleString()}`;
+        }
+
+        tripsInput.addEventListener('input', updateSimulator);
+        priceInput.addEventListener('input', updateSimulator);
+
+        tripPresetBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            tripsInput.value = btn.dataset.trips;
+            updateSimulator();
+          });
+        });
+
+        pricePresetBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            priceInput.value = btn.dataset.price;
+            updateSimulator();
+          });
+        });
+
+        updateSimulator();
+      }
+    });
+  </script>
+</body>
+</html>
