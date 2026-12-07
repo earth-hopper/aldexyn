@@ -1,362 +1,749 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" class="text-[17px]">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>マイページ | Earthhopper</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>マイページ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alpine: '#0B1320',
+            glacier: '#0284C7',
+            glacierBright: '#38BDF8',
+            snow: '#F8FAFC',
+            mist: '#F1F5F9',
+            ink: '#0F172A',
+            slateText: '#1E293B',
+            subText: '#475569',
+            line: '#06C755',
+            lineHover: '#05B34C'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+            eng: ['"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
   <style>
-    body { font-family: 'Inter', 'Noto Sans JP', sans-serif; }
-    
+    * { -webkit-tap-highlight-color: transparent; }
+    body {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: "palt";
+      line-height: 1.6;
+    }
+
+    .tabular-nums { font-variant-numeric: tabular-nums; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    
+
     .shine-effect::after {
       content: '';
       position: absolute;
       top: 0; left: -100%; width: 50%; height: 100%;
-      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0) 100%);
+      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(56,189,248,0.14) 50%, rgba(255,255,255,0) 100%);
       transform: skewX(-20deg);
-      animation: shine 6s infinite;
+      animation: shine 7s infinite;
+      pointer-events: none;
     }
     @keyframes shine {
       0% { left: -100%; }
-      20% { left: 200%; }
+      22% { left: 200%; }
       100% { left: 200%; }
     }
   </style>
 </head>
-<body class="bg-[#f4f9ff] text-slate-800 antialiased flex justify-center">
+<body class="font-sans text-ink antialiased flex justify-center selection:bg-glacier selection:text-white">
 
-  <div class="w-full max-w-md bg-white min-h-screen shadow-2xl relative overflow-x-hidden no-scrollbar">
+  <div class="w-full max-w-md bg-white min-h-screen shadow-xl relative overflow-x-hidden pb-[env(safe-area-inset-bottom)]">
 
-    <div class="bg-gradient-to-b from-[#e0f0ff] to-white pt-6 pb-8 px-5 rounded-b-3xl shadow-sm relative z-10">
-      
-      <div class="relative w-full aspect-[1.58/1] rounded-2xl p-6 text-white shadow-xl bg-gradient-to-br from-sky-400 via-blue-500 to-indigo-600 overflow-hidden shine-effect">
-        <div class="absolute -top-10 -right-10 w-40 h-40 bg-white opacity-10 rounded-full blur-2xl"></div>
-        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-sky-200 opacity-20 rounded-full blur-xl"></div>
-        
-        <div class="flex justify-between items-center relative z-10">
-          <h1 class="text-2xl font-bold tracking-wider font-eng">EARTH HOPPER</h1>
+    <!-- =====================================================================
+         1. HERO：メンバーズカード（黄金比 1.618:1）＋ 提携スキー場を見る
+    ====================================================================== -->
+    <header class="px-5 pt-5 pb-7 bg-gradient-to-b from-mist/90 to-white">
+      <!-- メンバーズカード（黄金比 aspect-[1.618/1]） -->
+      <div class="relative w-full aspect-[1.618/1] rounded-2xl p-5 text-white shadow-[0_18px_38px_rgba(11,19,32,0.22)] bg-gradient-to-br from-alpine via-[#10233E] to-[#024E7A] border border-white/10 overflow-hidden shine-effect flex flex-col justify-between">
+        <div class="absolute -top-14 -right-14 w-44 h-44 bg-glacierBright/20 rounded-full blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-14 -left-14 w-36 h-36 bg-glacier/25 rounded-full blur-xl pointer-events-none"></div>
+        <svg class="absolute right-0 bottom-0 w-48 h-48 text-white/[0.04] pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <circle cx="170" cy="170" r="60" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="170" cy="170" r="100" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="170" cy="170" r="140" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+
+        <!-- カードヘッダー：左にラベル、右上にロゴをコンパクト配置 -->
+        <div class="flex justify-between items-start relative z-10">
+          <span class="font-eng text-[11px] font-extrabold tracking-[0.2em] text-glacierBright uppercase pt-0.5">
+            MEMBER CARD
+          </span>
+          <img src="logo.png" alt="EARTH HOPPER" width="120" height="27" decoding="async"
+               class="h-6 w-auto object-contain">
         </div>
 
-        <div class="mt-8 relative z-10">
-          <p class="text-sm font-bold tracking-widest text-sky-100 mb-1">保有マイル</p>
-          <div class="flex items-baseline gap-2">
-            <span class="text-5xl font-black font-eng">12,500</span>
-            <span class="text-lg font-bold opacity-90 font-eng">miles</span>
+        <!-- 保有マイル -->
+        <div class="relative z-10 my-auto">
+          <p class="text-xs font-bold tracking-wider text-white/85 mb-0.5">保有マイル</p>
+          <div class="flex items-baseline gap-1.5">
+            <span class="text-[46px] leading-none font-black font-eng tracking-tight tabular-nums">500</span>
+            <span class="text-lg font-extrabold text-glacierBright font-eng">M</span>
           </div>
         </div>
 
-        <div class="absolute bottom-5 left-6 right-6 flex justify-between items-end z-10">
+        <!-- カードフッター：有効期限 ＆ 累計獲得 -->
+        <div class="relative z-10 pt-2.5 border-t border-white/20 flex items-end justify-between gap-2">
           <div>
-            <p class="text-xs text-sky-100 font-bold tracking-wider mb-0.5">生涯獲得マイル</p>
-            <p class="text-base font-bold opacity-90 font-eng">45,000 miles</p>
+            <p class="text-[11px] text-white/80 font-bold tracking-wider mb-0.5">有効期限</p>
+            <p class="text-[15px] font-black text-white tracking-wide font-eng tabular-nums">2027/12/1</p>
+          </div>
+          <div class="text-right">
+            <p class="text-[11px] text-white/80 font-bold tracking-wider mb-0.5">累計獲得</p>
+            <p class="text-[15px] font-extrabold text-glacierBright font-eng tabular-nums">500 <span class="text-xs font-bold">M</span></p>
           </div>
         </div>
       </div>
 
-      <div class="mt-5 bg-white rounded-xl border border-amber-200 shadow-sm overflow-hidden flex items-stretch">
-        <div class="bg-amber-100 px-4 flex items-center justify-center text-amber-600">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+      <!-- 提携施設を見るボタン -->
+      <div class="mt-4">
+        <a href="https://www.hopper.earth/#fields"
+           class="w-full py-4 px-5 rounded-full bg-glacier hover:bg-[#0369A1] text-white font-black text-base shadow-[0_8px_20px_rgba(2,132,199,0.25)] flex items-center justify-between transition-all active:scale-[0.98]">
+          <span class="flex items-center gap-2.5">
+            <svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 19l6-11 4 7 3-5 5 9H3z"></path>
+            </svg>
+            <span>提携施設を見る</span>
+          </span>
+          <svg class="w-5 h-5 text-white/95" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- =====================================================================
+         2. チャージ
+    ====================================================================== -->
+    <section class="py-8 bg-snow border-t border-slate-200/70">
+      <div class="px-5 flex items-center justify-between mb-5">
+        <div>
+          <p class="font-eng text-xs font-bold tracking-[0.18em] text-glacier uppercase">CHARGE</p>
+          <h2 class="text-[22px] font-black text-ink leading-snug">チャージ</h2>
+        </div>
+        <button type="button" data-modal-open="charge-hint-modal"
+                class="min-h-[40px] text-[13px] font-bold text-glacier bg-glacier/10 hover:bg-glacier/15 px-4 py-2 rounded-full inline-flex items-center gap-1 transition-colors active:scale-95">
+          <span>ヒント</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="charge-carousel" class="flex gap-3.5 overflow-x-auto no-scrollbar pb-2 pt-1 snap-x snap-mandatory scroll-px-5 px-5">
+        <!-- Light Charge -->
+        <div class="charge-card snap-start shrink-0 w-[272px] bg-white rounded-2xl p-6 border border-slate-200/80 shadow-[0_4px_16px_rgba(15,23,42,0.05)] relative overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <p class="text-glacier font-bold text-base font-eng tracking-wide">Light</p>
+              <span class="text-xs font-black text-glacier bg-glacier/10 px-2.5 py-1 rounded-md">20%お得</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mt-3 mb-1">
+              <span class="text-[38px] leading-none font-black text-ink font-eng tabular-nums">12,000</span>
+              <span class="text-[15px] text-slateText font-bold">マイル</span>
+            </div>
+            <p class="text-lg font-black text-subText mb-6 font-eng tabular-nums">¥10,000</p>
+          </div>
+          <button type="button" class="w-full bg-mist hover:bg-glacier text-ink hover:text-white font-black py-3.5 rounded-xl text-base transition-colors active:scale-[0.98]">チャージする</button>
+        </div>
+
+        <!-- Standard Charge -->
+        <div class="charge-card snap-start shrink-0 w-[272px] bg-white rounded-2xl p-6 border-2 border-glacier/40 shadow-[0_6px_20px_rgba(2,132,199,0.08)] relative overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <p class="text-sky-700 font-bold text-base font-eng tracking-wide">Standard</p>
+              <span class="text-xs font-black text-sky-700 bg-sky-100/80 px-2.5 py-1 rounded-md">23%お得</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mt-3 mb-1">
+              <span class="text-[38px] leading-none font-black text-ink font-eng tabular-nums">37,000</span>
+              <span class="text-[15px] text-slateText font-bold">マイル</span>
+            </div>
+            <p class="text-lg font-black text-subText mb-6 font-eng tabular-nums">¥30,000</p>
+          </div>
+          <button type="button" class="w-full bg-glacier hover:bg-[#0369A1] text-white font-black py-3.5 rounded-xl text-base transition-colors active:scale-[0.98]">チャージする</button>
+        </div>
+
+        <!-- Premium Charge -->
+        <div class="charge-card snap-start shrink-0 w-[276px] bg-alpine rounded-2xl p-6 shadow-[0_8px_24px_rgba(11,19,32,0.18)] relative overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <p class="text-glacierBright font-bold text-base font-eng tracking-wide">Premium</p>
+              <span class="text-xs font-black text-alpine bg-glacierBright px-2.5 py-1 rounded-md">26%お得</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mt-3 mb-1">
+              <span class="text-[38px] leading-none font-black text-white font-eng tabular-nums">63,000</span>
+              <span class="text-[15px] text-glacierBright font-bold">マイル</span>
+            </div>
+            <p class="text-lg font-black text-white/85 mb-6 font-eng tabular-nums">¥50,000</p>
+          </div>
+          <button type="button" class="w-full bg-glacierBright hover:bg-sky-300 text-alpine font-black py-3.5 rounded-xl text-base transition-colors active:scale-[0.98]">チャージする</button>
+        </div>
+      </div>
+
+      <!-- 横スクロール位置インジケーター -->
+      <div class="flex justify-center items-center gap-2 mt-4" aria-hidden="true">
+        <span class="charge-dot w-5 h-1.5 rounded-full bg-glacier transition-all duration-300"></span>
+        <span class="charge-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+        <span class="charge-dot w-1.5 h-1.5 rounded-full bg-slate-300 transition-all duration-300"></span>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. ミッション
+    ====================================================================== -->
+    <section class="px-5 py-8 bg-white">
+      <div class="flex items-center justify-between mb-6">
+        <div>
+          <p class="font-eng text-xs font-bold tracking-[0.18em] text-glacier uppercase">MISSIONS</p>
+          <h2 class="text-[22px] font-black text-ink leading-snug">ミッション</h2>
+        </div>
+        <button type="button" data-modal-open="mission-hint-modal"
+                class="min-h-[40px] text-[13px] font-bold text-glacier bg-glacier/10 hover:bg-glacier/15 px-4 py-2 rounded-full inline-flex items-center gap-1 transition-colors active:scale-95">
+          <span>ヒント</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+      </div>
+
+      <div class="divide-y divide-slate-200/70">
+        <!-- プロホッパー（0 / 3 / 6 / 12 / 24回） -->
+        <div class="pb-7">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l2-9 5 4 2-6 2 6 5-4 2 9H3z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 20h16"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-[17px] font-black text-ink leading-snug mb-0.5">プロホッパー</h3>
+              <p class="text-[13px] font-bold text-subText">これまでの利用回数</p>
+            </div>
+          </div>
+          <div class="relative w-full pt-1 px-0.5">
+            <div class="absolute top-[22px] left-4 right-4 h-2.5 bg-mist rounded-full"></div>
+            <div class="flex justify-between relative z-10 tabular-nums">
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-glacier text-white ring-4 ring-glacier/15 flex items-center justify-center font-extrabold mb-1.5 text-[15px] font-eng">0</div>
+                <span class="text-glacier font-extrabold text-[11px] font-eng">START</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">3</div>
+                <span class="text-subText font-bold text-xs font-eng">500M</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">6</div>
+                <span class="text-subText font-bold text-xs font-eng">1,000M</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">12</div>
+                <span class="text-subText font-bold text-xs font-eng">1,500M</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">24</div>
+                <span class="text-subText font-bold text-xs font-eng">2,000M</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- エリアホッパー -->
+        <div class="py-7">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polygon stroke-linecap="round" stroke-linejoin="round" points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-[17px] font-black text-ink leading-snug mb-0.5">エリアホッパー</h3>
+              <p class="text-[13px] font-bold text-subText">周遊した地域の数</p>
+            </div>
+          </div>
+          <div class="relative w-full pt-1 px-2">
+            <div class="absolute top-[22px] left-6 right-6 h-2.5 bg-mist rounded-full"></div>
+            <div class="flex justify-between relative z-10 tabular-nums">
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-glacier text-white ring-4 ring-glacier/15 flex items-center justify-center font-extrabold mb-1.5 text-[15px] font-eng">0</div>
+                <span class="text-glacier font-extrabold text-[11px] font-eng">START</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">3</div>
+                <span class="text-subText font-bold text-xs font-eng">500M</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">5</div>
+                <span class="text-subText font-bold text-xs font-eng">1,000M</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- カテゴリホッパー -->
+        <div class="py-7">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16c2.5-2 5.5-2 8 0s5.5 2 10 0"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 20c2.5-2 5.5-2 8 0s5.5 2 10 0"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12l5-7 4 5 2.5-3.5L20 12"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-[17px] font-black text-ink leading-snug mb-0.5">カテゴリホッパー</h3>
+              <p class="text-[13px] font-bold text-subText">遊んだスポーツの種類</p>
+            </div>
+          </div>
+          <div class="relative w-full pt-1 px-2">
+            <div class="absolute top-[22px] left-6 right-6 h-2.5 bg-mist rounded-full"></div>
+            <div class="flex justify-between relative z-10 tabular-nums">
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-glacier text-white ring-4 ring-glacier/15 flex items-center justify-center font-extrabold mb-1.5 text-[15px] font-eng">0</div>
+                <span class="text-glacier font-extrabold text-[11px] font-eng">START</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">3</div>
+                <span class="text-subText font-bold text-xs font-eng">500M</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">5</div>
+                <span class="text-subText font-bold text-xs font-eng">1,000M</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ノマドホッパー -->
+        <div class="pt-7">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4L3 20h18L12 4z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 13v7"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 20L12 15l2.5 5"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-[17px] font-black text-ink leading-snug mb-0.5">ノマドホッパー</h3>
+              <p class="text-[13px] font-bold text-subText">平日の利用回数</p>
+            </div>
+          </div>
+          <div class="relative w-full pt-1 px-2">
+            <div class="absolute top-[22px] left-6 right-6 h-2.5 bg-mist rounded-full"></div>
+            <div class="flex justify-between relative z-10 tabular-nums">
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-glacier text-white ring-4 ring-glacier/15 flex items-center justify-center font-extrabold mb-1.5 text-[15px] font-eng">0</div>
+                <span class="text-glacier font-extrabold text-[11px] font-eng">START</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">3</div>
+                <span class="text-subText font-bold text-xs font-eng">500M</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <div class="w-10 h-10 rounded-full bg-mist text-subText flex items-center justify-center font-bold mb-1.5 text-[15px] font-eng">5</div>
+                <span class="text-subText font-bold text-xs font-eng">1,000M</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. お友達招待
+    ====================================================================== -->
+    <section class="px-5 py-9 bg-snow border-y border-slate-200/70 text-center">
+      <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-1.5">INVITE FRIENDS</p>
+      <h2 class="text-[22px] font-black text-ink mb-1.5 leading-snug">お友達招待でマイルGET!</h2>
+      <p class="text-[15px] text-subText mb-8 font-bold">あなたも友達も、お得にホッピングしよう</p>
+
+      <div class="flex justify-between items-start gap-1.5 mb-8">
+        <div class="flex-1 flex flex-col items-center">
+          <div class="w-12 h-12 bg-white border border-slate-200 rounded-full flex items-center justify-center text-glacier font-black shadow-xs mb-2.5 text-base font-eng">1</div>
+          <p class="text-[13px] font-bold text-ink leading-relaxed">LINEで招待<br>リンクを送る</p>
+        </div>
+        <div class="mt-4 text-slate-400">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
           </svg>
         </div>
-        <div class="p-3.5 flex-1">
-          <p class="text-sm font-bold text-amber-700 mb-0.5">マイル有効期限</p>
-          <p class="text-lg font-black text-slate-800 tracking-wide flex items-baseline gap-2">
-            2027年9月17日
-            <span class="text-xs font-bold text-slate-500">(最終利用日から1年)</span>
+        <div class="flex-1 flex flex-col items-center">
+          <div class="w-12 h-12 bg-white border border-slate-200 rounded-full flex items-center justify-center text-glacier font-black shadow-xs mb-2.5 text-base font-eng">2</div>
+          <p class="text-[13px] font-bold text-ink leading-relaxed">コード入力で<br><span class="text-glacier font-black">友達に500M</span></p>
+        </div>
+        <div class="mt-4 text-slate-400">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </div>
+        <div class="flex-1 flex flex-col items-center">
+          <div class="w-12 h-12 bg-white border border-slate-200 rounded-full flex items-center justify-center text-glacier font-black shadow-xs mb-2.5 text-base font-eng">3</div>
+          <p class="text-[13px] font-bold text-ink leading-relaxed">友達の利用で<br><span class="text-glacier font-black">あなたに300M</span></p>
+        </div>
+      </div>
+
+      <button type="button" class="w-full bg-line hover:bg-lineHover text-white font-black py-4 rounded-full flex justify-center items-center gap-2.5 shadow-[0_10px_24px_rgba(6,199,85,0.28)] transition-all active:scale-[0.98] text-[17px] mb-3">
+        <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 5.92 2 10.75c0 2.75 1.46 5.2 3.74 6.8-.17 1.15-.63 2.58-1.42 3.63-.21.28-.02.68.33.64 1.68-.19 3.66-.78 4.96-1.57.77.18 1.57.27 2.39.27 5.52 0 10-3.92 10-8.75S17.52 2 12 2z"/>
+        </svg>
+        <span>招待リンクを送る</span>
+      </button>
+
+      <a href="#" class="inline-flex items-center justify-center min-h-[44px] text-glacier font-bold text-[15px] underline underline-offset-4 hover:opacity-80 px-4 mb-4">
+        招待コードを表示する
+      </a>
+
+      <p class="text-[13px] text-subText font-medium leading-relaxed text-left bg-white rounded-xl p-4 border border-slate-200/80">
+        ※招待されたお友達が会員登録してから、<span class="text-ink font-black">24時間以内</span>にコード入力を完了することが条件です。
+      </p>
+    </section>
+
+    <!-- =====================================================================
+         5. メニューリスト
+    ====================================================================== -->
+    <nav aria-label="マイページメニュー" class="px-5 pt-2 pb-10 bg-white divide-y divide-slate-200/70">
+
+      <a href="#" class="flex items-center justify-between py-4 min-h-[56px] active:bg-slate-50 transition">
+        <div class="flex items-center gap-3.5 text-ink">
+          <svg class="w-5 h-5 text-subText shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span class="text-base font-bold">利用履歴の閲覧</span>
+        </div>
+        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+
+      <a href="#" class="flex items-center justify-between py-4 min-h-[56px] active:bg-slate-50 transition">
+        <div class="flex items-center gap-3.5 text-ink">
+          <svg class="w-5 h-5 text-subText shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+          <span class="text-base font-bold">会員情報の編集</span>
+        </div>
+        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+
+      <a href="#" class="flex items-center justify-between py-4 min-h-[56px] active:bg-slate-50 transition">
+        <div class="flex items-center gap-3.5 text-ink">
+          <svg class="w-5 h-5 text-subText shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path></svg>
+          <span class="text-base font-bold">特典コードの利用</span>
+        </div>
+        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+
+      <a href="https://www.hopper.earth/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-4 min-h-[56px] active:bg-slate-50 transition">
+        <div class="flex items-center gap-3.5 text-ink">
+          <svg class="w-5 h-5 text-subText shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+          <span class="text-base font-bold">ホームページ</span>
+        </div>
+        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+
+      <a href="https://x.com/earth_hopper" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-4 min-h-[56px] active:bg-slate-50 transition">
+        <div class="flex items-center gap-3.5 text-ink">
+          <svg class="w-4 h-4 text-subText ml-0.5 mr-0.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span class="text-base font-bold">X アカウント</span>
+        </div>
+        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+
+      <a href="https://www.instagram.com/earthhopperpass" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-4 min-h-[56px] active:bg-slate-50 transition">
+        <div class="flex items-center gap-3.5 text-ink">
+          <svg class="w-5 h-5 text-subText fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span class="text-base font-bold">Instagram アカウント</span>
+        </div>
+        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+
+      <a href="https://www.hopper.earth/#faq" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-4 min-h-[56px] active:bg-slate-50 transition">
+        <div class="flex items-center gap-3.5 text-ink">
+          <svg class="w-5 h-5 text-subText shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          <span class="text-base font-bold">FAQ・お問い合わせ</span>
+        </div>
+        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+
+    </nav>
+
+  </div>
+
+  <!-- =====================================================================
+       MODAL 01：チャージ「ヒント」モーダル
+  ====================================================================== -->
+  <div id="charge-hint-modal" role="dialog" aria-modal="true" aria-labelledby="charge-hint-title"
+       class="app-modal fixed inset-0 z-50 hidden items-end sm:items-center justify-center">
+    <div data-modal-backdrop class="fixed inset-0 bg-alpine/60 backdrop-blur-xs transition-opacity opacity-0"></div>
+
+    <div data-modal-panel
+         class="relative z-10 w-full max-w-md bg-white rounded-t-3xl sm:rounded-3xl p-6 pb-[calc(2rem+env(safe-area-inset-bottom))] shadow-2xl transform translate-y-full sm:translate-y-4 sm:opacity-0 transition-all duration-300 ease-out">
+      <div class="w-10 h-1 bg-slate-200 rounded-full mx-auto mb-5 sm:hidden"></div>
+
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-glacier"></span>
+          <h3 id="charge-hint-title" class="text-[19px] font-black text-ink">チャージについて</h3>
+        </div>
+        <button type="button" data-modal-close aria-label="閉じる"
+                class="w-10 h-10 rounded-full bg-mist hover:bg-slate-200 flex items-center justify-center text-slateText transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <p class="text-[15px] text-slateText leading-[1.75] mb-5">
+        事前にチャージしておけば、通常よりさらにお得にマイルが貯まり、現地での決済なしでスマートに遊べます！
+      </p>
+
+      <div class="space-y-4 divide-y divide-slate-200/70">
+        <div class="pt-4 first:pt-0">
+          <h4 class="text-[15px] font-black text-glacier mb-1.5">有効期限はいつまで？</h4>
+          <p class="text-[15px] text-slateText leading-[1.75]">
+            最後に遊んだ日から1年間です。遊ぶたび（＝購入するたび）に更新されるので安心！
+          </p>
+        </div>
+
+        <div class="pt-4">
+          <h4 class="text-[15px] font-black text-glacier mb-1.5">チャージしたマイルを使うとマイルは付く？</h4>
+          <p class="text-[15px] text-slateText leading-[1.75]">
+            チャージ時にお得なマイルを先渡ししているため、追加マイル還元はありません。
           </p>
         </div>
       </div>
-    </div>
 
-    <div class="px-5 py-8 space-y-12">
-
-      <section>
-        <div class="flex items-center justify-between mb-5">
-          <h2 class="text-xl font-black text-slate-800 flex items-center gap-3">
-            <span class="bg-blue-100 text-blue-600 p-2 rounded-lg"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg></span>
-            マイルチャージ
-          </h2>
-          <span class="text-sm font-bold text-red-600 bg-red-50 px-3 py-1.5 rounded-full animate-pulse">都度購入よりお得</span>
-        </div>
-        
-        <div class="flex space-x-5 overflow-x-auto no-scrollbar pb-4 pt-2 snap-x pr-5">
-          
-          <div class="snap-start flex-none w-[280px] bg-white border border-sky-100 rounded-2xl shadow-sm p-6 relative overflow-hidden">
-            <div class="absolute top-0 right-0 bg-gradient-to-r from-sky-400 to-blue-500 text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl shadow-sm">20%お得</div>
-            <p class="text-sky-500 font-bold text-base mb-2 font-eng tracking-wide">Light Charge</p>
-            <div class="flex items-baseline gap-1 mb-1 mt-4">
-              <span class="text-[40px] leading-none font-black text-blue-600 font-eng">12,000</span><span class="text-sm text-slate-600 font-bold">マイル</span>
-            </div>
-            <h3 class="text-xl font-black text-slate-800 mb-6 font-eng">¥10,000</h3>
-            <button class="w-full bg-sky-50 text-blue-600 font-bold py-4 rounded-xl text-base hover:bg-sky-100 transition active:scale-[0.98]">チャージする</button>
-          </div>
-
-          <div class="snap-start flex-none w-[280px] bg-white border border-sky-100 rounded-2xl shadow-sm p-6 relative overflow-hidden">
-            <div class="absolute top-0 right-0 bg-gradient-to-r from-orange-400 to-red-500 text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl shadow-sm">23%お得</div>
-            <p class="text-orange-500 font-bold text-base mb-2 font-eng tracking-wide">Standard Charge</p>
-            <div class="flex items-baseline gap-1 mb-1 mt-4">
-              <span class="text-[40px] leading-none font-black text-blue-600 font-eng">37,000</span><span class="text-sm text-slate-600 font-bold">マイル</span>
-            </div>
-            <h3 class="text-xl font-black text-slate-800 mb-6 font-eng">¥30,000</h3>
-            <button class="w-full bg-sky-50 text-blue-600 font-bold py-4 rounded-xl text-base hover:bg-sky-100 transition active:scale-[0.98]">チャージする</button>
-          </div>
-
-          <div class="snap-start flex-none w-[280px] bg-gradient-to-br from-slate-800 to-slate-900 border border-slate-700 rounded-2xl shadow-md p-6 relative overflow-hidden">
-            <div class="absolute top-0 right-0 bg-gradient-to-r from-yellow-400 to-yellow-600 text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl shadow-sm">26%お得・1番人気</div>
-            <p class="text-yellow-400 font-bold text-base mb-2 font-eng tracking-wide">Premium Charge</p>
-            <div class="flex items-baseline gap-1 mb-1 mt-4">
-              <span class="text-[40px] leading-none font-black text-white font-eng">63,000</span><span class="text-sm text-slate-300 font-bold">マイル</span>
-            </div>
-            <h3 class="text-xl font-black text-white mb-6 font-eng">¥50,000</h3>
-            <button class="w-full bg-gradient-to-r from-yellow-400 to-yellow-500 text-slate-900 font-bold py-4 rounded-xl text-base hover:opacity-90 transition active:scale-[0.98]">チャージする</button>
-          </div>
-          
-        </div>
-      </section>
-
-      <section>
-        <div class="flex flex-col gap-4 mb-6">
-          <div class="flex items-center justify-between">
-            <h2 class="text-xl font-black text-slate-800 flex items-center gap-3">
-              <span class="bg-indigo-100 text-indigo-600 p-2 rounded-lg"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg></span>
-              ミッション
-            </h2>
-            <a href="mission.html" class="text-sm font-bold text-indigo-600 bg-indigo-50 px-4 py-2.5 rounded-full hover:bg-indigo-100 transition flex items-center gap-1 active:scale-[0.98]">
-              ミッションについて
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-            </a>
-          </div>
-          <p class="text-sm font-bold text-slate-500 bg-slate-100/70 p-3 rounded-xl border border-slate-200">
-            ※ミッションは<span class="text-indigo-600">直近1年間の実績</span>で判定されます
-          </p>
-        </div>
-        
-        <div class="grid grid-cols-1 gap-5">
-          <div class="bg-white border border-sky-100 rounded-2xl p-5 shadow-sm">
-            <div class="flex items-center gap-4 mb-5">
-              <div class="text-[40px] leading-none">👑</div>
-              <div>
-                <h3 class="text-lg font-black text-slate-800 leading-tight mb-1">プロホッパー</h3>
-                <p class="text-sm font-bold text-slate-600">利用回数を重ねよう！</p>
-              </div>
-            </div>
-            <div class="relative w-full mt-8 px-3">
-              <div class="absolute top-4 left-6 right-6 h-2 bg-slate-100 rounded-full"></div>
-              <div class="absolute top-4 left-6 h-2 bg-blue-500 rounded-full" style="width: 33%"></div>
-              <div class="flex justify-between relative z-10 text-xs">
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">0</div>
-                  <span class="text-slate-500 font-bold text-[10px]">START</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">3</div>
-                  <span class="text-blue-600 font-bold font-eng">300M</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">6</div>
-                  <span class="text-slate-500 font-bold font-eng">500M</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">12</div>
-                  <span class="text-slate-500 font-bold font-eng">1000M</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-white border border-sky-100 rounded-2xl p-5 shadow-sm">
-            <div class="flex items-center gap-4 mb-5">
-              <div class="text-[40px] leading-none">🗺️</div>
-              <div>
-                <h3 class="text-lg font-black text-slate-800 leading-tight mb-1">エリアホッパー</h3>
-                <p class="text-sm font-bold text-slate-600">異なるエリアを制覇しよう！</p>
-              </div>
-            </div>
-            <div class="relative w-full mt-8 px-3">
-              <div class="absolute top-4 left-6 right-6 h-2 bg-slate-100 rounded-full"></div>
-              <div class="absolute top-4 left-6 h-2 bg-indigo-500 rounded-full" style="width: 15%"></div>
-              <div class="flex justify-between relative z-10 text-xs">
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-indigo-500 text-white flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">0</div>
-                  <span class="text-slate-500 font-bold text-[10px]">START</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">3</div>
-                  <span class="text-slate-500 font-bold font-eng">500M</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">5</div>
-                  <span class="text-slate-500 font-bold font-eng">1000M</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-white border border-sky-100 rounded-2xl p-5 shadow-sm">
-            <div class="flex items-center gap-4 mb-5">
-              <div class="text-[40px] leading-none">🏂</div>
-              <div>
-                <h3 class="text-lg font-black text-slate-800 leading-tight mb-1">カテゴリホッパー</h3>
-                <p class="text-sm font-bold text-slate-600">様々なアクティビティを体験！</p>
-              </div>
-            </div>
-            <div class="relative w-full mt-8 px-3">
-              <div class="absolute top-4 left-6 right-6 h-2 bg-slate-100 rounded-full"></div>
-              <div class="absolute top-4 left-6 right-6 h-2 bg-teal-500 rounded-full"></div>
-              <div class="flex justify-between relative z-10 text-xs">
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-teal-500 text-white flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">0</div>
-                  <span class="text-slate-500 font-bold text-[10px]">START</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-teal-500 text-white flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">3</div>
-                  <span class="text-teal-600 font-bold font-eng">500M</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-teal-500 text-white flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">5</div>
-                  <span class="text-teal-600 font-bold font-eng">1000M</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-white border border-sky-100 rounded-2xl p-5 shadow-sm opacity-90">
-            <div class="flex items-center gap-4 mb-5">
-              <div class="text-[40px] leading-none">🏕️</div>
-              <div>
-                <h3 class="text-lg font-black text-slate-800 leading-tight mb-1">ノマドホッパー</h3>
-                <p class="text-sm font-bold text-slate-600">平日もアウトドアを満喫！</p>
-              </div>
-            </div>
-            <div class="relative w-full mt-8 px-3">
-              <div class="absolute top-4 left-6 right-6 h-2 bg-slate-100 rounded-full"></div>
-              <div class="flex justify-between relative z-10 text-xs">
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-orange-400 text-white flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">0</div>
-                  <span class="text-slate-500 font-bold text-[10px]">START</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">3</div>
-                  <span class="text-slate-500 font-bold font-eng">500M</span>
-                </div>
-                <div class="flex flex-col items-center">
-                  <div class="w-10 h-10 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold mb-2 shadow-sm text-base font-eng">5</div>
-                  <span class="text-slate-500 font-bold font-eng">1000M</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <section>
-        <div class="bg-gradient-to-b from-[#e8f4ff] to-[#f4f9ff] rounded-3xl p-6 border border-blue-100 text-center shadow-sm">
-          <h2 class="text-2xl font-black text-blue-900 mb-2">お友達招待でマイルGET!</h2>
-          <p class="text-base text-blue-800 mb-8 font-bold">あなたも友達も、お得にホッピングしよう</p>
-          
-          <div class="flex justify-between items-start gap-2 mb-10">
-            <div class="flex-1 flex flex-col items-center">
-              <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-blue-600 font-black shadow-md mb-3 text-xl border border-blue-50 font-eng">1</div>
-              <p class="text-sm font-bold text-slate-700 leading-relaxed">LINEで招待<br>リンクを送る</p>
-            </div>
-            <div class="mt-5 text-blue-300 font-black">▶</div>
-            <div class="flex-1 flex flex-col items-center">
-              <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-blue-600 font-black shadow-md mb-3 text-xl border border-blue-50 font-eng">2</div>
-              <p class="text-sm font-bold text-slate-700 leading-relaxed">コード入力で<br><span class="text-red-600">友達に300M</span></p>
-            </div>
-            <div class="mt-5 text-blue-300 font-black">▶</div>
-            <div class="flex-1 flex flex-col items-center">
-              <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-blue-600 font-black shadow-md mb-3 text-xl border border-blue-50 font-eng">3</div>
-              <p class="text-sm font-bold text-slate-700 leading-relaxed">友達の利用で<br><span class="text-red-600">あなたに300M</span></p>
-            </div>
-          </div>
-
-          <button class="w-full bg-[#06C755] text-white font-black py-4 rounded-xl flex justify-center items-center gap-3 shadow-[0_8px_20px_rgba(6,199,85,0.3)] hover:opacity-90 transition active:scale-[0.98] text-lg mb-5">
-            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.814 3.968 8.956 9.544 9.613.373.045.867.135 1.002.322.122.167.079.426.038.601-.054.238-.344 1.258-.419 1.547-.1.393-.483 1.931 1.697 1.012 2.181-.919 11.838-6.974 11.838-12.871l.3-11.836h-.002z"/></svg>
-            招待リンクを送る
-          </button>
-
-          <a href="#" class="inline-block text-blue-600 font-bold text-base underline-offset-4 hover:underline py-2 px-4 rounded-lg hover:bg-blue-50 transition mb-5">
-            招待コードを表示する
-          </a>
-
-          <div class="pt-5 border-t border-blue-200">
-            <p class="text-xs text-blue-800 font-bold leading-relaxed text-left bg-white/50 p-4 rounded-xl">
-              ※招待されたお友達がアースホッパー公式LINEを追加してから、<span class="text-red-500 font-black">1ヶ月以内</span>にコード入力等を完了することが条件です。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="pb-12">
-        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-          
-          <a href="#" class="flex items-center justify-between py-5 px-5 border-b border-slate-100 hover:bg-slate-50 transition active:bg-slate-100">
-            <div class="flex items-center gap-4 text-slate-800">
-              <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-              <span class="text-base font-bold">利用履歴の閲覧</span>
-            </div>
-            <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          </a>
-          
-          <a href="#" class="flex items-center justify-between py-5 px-5 border-b border-slate-100 hover:bg-slate-50 transition active:bg-slate-100">
-            <div class="flex items-center gap-4 text-slate-800">
-              <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
-              <span class="text-base font-bold">会員情報の編集</span>
-            </div>
-            <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          </a>
-
-          <a href="#" class="flex items-center justify-between py-5 px-5 border-b border-slate-100 hover:bg-slate-50 transition active:bg-slate-100">
-            <div class="flex items-center gap-4 text-slate-800">
-              <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path></svg>
-              <span class="text-base font-bold">特典コードの利用</span>
-            </div>
-            <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          </a>
-
-          <a href="#" class="flex items-center justify-between py-5 px-5 border-b border-slate-100 hover:bg-slate-50 transition active:bg-slate-100">
-            <div class="flex items-center gap-4 text-slate-800">
-              <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
-              <span class="text-base font-bold">ホームページ</span>
-            </div>
-            <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          </a>
-
-          <a href="#" class="flex items-center justify-between py-5 px-5 border-b border-slate-100 hover:bg-slate-50 transition active:bg-slate-100">
-            <div class="flex items-center gap-4 text-slate-800">
-              <svg class="w-6 h-6 text-slate-400" fill="currentColor" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg>
-              <span class="text-base font-bold">X アカウント</span>
-            </div>
-            <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          </a>
-
-          <a href="#" class="flex items-center justify-between py-5 px-5 border-b border-slate-100 hover:bg-slate-50 transition active:bg-slate-100">
-            <div class="flex items-center gap-4 text-slate-800">
-              <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8a5 5 0 015-5h8a5 5 0 015 5v8a5 5 0 01-5 5H8a5 5 0 01-5-5V8zm5-3a3 3 0 00-3 3v8a3 3 0 003 3h8a3 3 0 003-3V8a3 3 0 00-3-3H8zm7.597 2.214a1 1 0 011-1h.01a1 1 0 110 2h-.01a1 1 0 01-1-1zM12 9a3 3 0 100 6 3 3 0 000-6zm-5 3a5 5 0 1110 0 5 5 0 01-10 0z"></path></svg>
-              <span class="text-base font-bold">Instagram アカウント</span>
-            </div>
-            <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          </a>
-
-          <a href="#" class="flex items-center justify-between py-5 px-5 hover:bg-slate-50 transition active:bg-slate-100">
-            <div class="flex items-center gap-4 text-slate-800">
-              <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-              <span class="text-base font-bold">FAQ・お問い合わせ</span>
-            </div>
-            <svg class="w-5 h-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-          </a>
-
-        </div>
-      </section>
-
+      <button type="button" data-modal-close
+              class="mt-6 w-full py-4 rounded-full bg-alpine hover:bg-slate-800 text-white font-black text-base transition-colors active:scale-[0.98]">
+        閉じる
+      </button>
     </div>
   </div>
+
+  <!-- =====================================================================
+       MODAL 02：ミッション「ヒント」モーダル
+  ====================================================================== -->
+  <div id="mission-hint-modal" role="dialog" aria-modal="true" aria-labelledby="mission-hint-title"
+       class="app-modal fixed inset-0 z-50 hidden items-end sm:items-center justify-center">
+    <div data-modal-backdrop class="fixed inset-0 bg-alpine/60 backdrop-blur-xs transition-opacity opacity-0"></div>
+
+    <div data-modal-panel
+         class="relative z-10 w-full max-w-md max-h-[85vh] overflow-y-auto no-scrollbar bg-white rounded-t-3xl sm:rounded-3xl p-6 pb-[calc(2rem+env(safe-area-inset-bottom))] shadow-2xl transform translate-y-full sm:translate-y-4 sm:opacity-0 transition-all duration-300 ease-out">
+      <div class="w-10 h-1 bg-slate-200 rounded-full mx-auto mb-5 sm:hidden"></div>
+
+      <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-glacier"></span>
+          <h3 id="mission-hint-title" class="text-[19px] font-black text-ink">ミッションについて</h3>
+        </div>
+        <button type="button" data-modal-close aria-label="閉じる"
+                class="w-10 h-10 rounded-full bg-mist hover:bg-slate-200 flex items-center justify-center text-slateText transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <p class="text-[15px] text-slateText leading-[1.75] mb-3">
+        通常の利用マイルに加えて、条件を達成するごとに<strong class="text-ink font-black">ボーナスマイル</strong>と称号を獲得できます。
+      </p>
+
+      <div class="bg-snow rounded-xl px-4 py-3 mb-5 border border-slate-200">
+        <p class="text-[13px] font-bold text-slateText">
+          ※達成判定期間は<span class="text-glacier font-black">直近1年間の利用実績</span>となります。
+        </p>
+      </div>
+
+      <div class="divide-y divide-slate-200/70">
+        <!-- 1. プロホッパー -->
+        <div class="py-4 first:pt-0">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-base font-black text-ink flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l2-9 5 4 2-6 2 6 5-4 2 9H3z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 20h16"></path>
+                </svg>
+              </span>
+              プロホッパー
+            </span>
+            <span class="font-eng text-xs font-black text-glacier tabular-nums">MAX 2,000M</span>
+          </div>
+          <p class="text-[13px] text-subText leading-relaxed">
+            これまでの利用回数（3回・6回・12回・24回）に応じてボーナス獲得。
+          </p>
+        </div>
+
+        <!-- 2. エリアホッパー -->
+        <div class="py-4">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-base font-black text-ink flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <polygon stroke-linecap="round" stroke-linejoin="round" points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </span>
+              エリアホッパー
+            </span>
+            <span class="font-eng text-xs font-black text-glacier tabular-nums">MAX 1,000M</span>
+          </div>
+          <p class="text-[13px] text-subText leading-relaxed mb-2">
+            日本各地のエリアを巡って達成（3エリア・5エリア制覇）。
+          </p>
+          <p class="text-xs font-bold text-glacier bg-glacier/10 inline-block px-2.5 py-1 rounded-md">
+            対象：北海道 / 東北 / 関東 / 信越 / 西日本
+          </p>
+        </div>
+
+        <!-- 3. カテゴリホッパー -->
+        <div class="py-4">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-base font-black text-ink flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 16c2.5-2 5.5-2 8 0s5.5 2 10 0"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12l5-7 4 5 2.5-3.5L20 12"></path>
+                </svg>
+              </span>
+              カテゴリホッパー
+            </span>
+            <span class="font-eng text-xs font-black text-glacier tabular-nums">MAX 1,000M</span>
+          </div>
+          <p class="text-[13px] text-subText leading-relaxed mb-2">
+            様々なアウトドア種目を体験して達成（3カテゴリ・5カテゴリ制覇）。
+          </p>
+          <p class="text-xs font-bold text-glacier bg-glacier/10 inline-block px-2.5 py-1 rounded-md font-eng">
+            対象：SNOW / WAVE / BIKE / SUP / CLIMB
+          </p>
+        </div>
+
+        <!-- 4. ノマドホッパー -->
+        <div class="py-4 last:pb-0">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-base font-black text-ink flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-glacier/10 text-glacier flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4L3 20h18L12 4z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 13v7"></path>
+                </svg>
+              </span>
+              ノマドホッパー
+            </span>
+            <span class="font-eng text-xs font-black text-glacier tabular-nums">MAX 1,000M</span>
+          </div>
+          <p class="text-[13px] text-subText leading-relaxed">
+            空いている平日の利用回数（3回・5回）に応じてボーナス獲得。
+          </p>
+        </div>
+      </div>
+
+      <button type="button" data-modal-close
+              class="mt-6 w-full py-4 rounded-full bg-alpine hover:bg-slate-800 text-white font-black text-base transition-colors active:scale-[0.98]">
+        閉じる
+      </button>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. チャージ横スクロールインジケーター連動
+      const carousel = document.getElementById('charge-carousel');
+      const dots = document.querySelectorAll('.charge-dot');
+      if (carousel && dots.length) {
+        carousel.addEventListener('scroll', () => {
+          const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+          if (maxScroll <= 0) return;
+          const ratio = carousel.scrollLeft / maxScroll;
+          const activeIndex = Math.min(dots.length - 1, Math.round(ratio * (dots.length - 1)));
+          dots.forEach((dot, idx) => {
+            if (idx === activeIndex) {
+              dot.classList.remove('w-1.5', 'bg-slate-300');
+              dot.classList.add('w-5', 'bg-glacier');
+            } else {
+              dot.classList.remove('w-5', 'bg-glacier');
+              dot.classList.add('w-1.5', 'bg-slate-300');
+            }
+          });
+        }, { passive: true });
+      }
+
+      // 2. モーダル制御
+      let activeModal = null;
+
+      function openModal(modal) {
+        if (!modal) return;
+        activeModal = modal;
+        document.body.style.overflow = 'hidden';
+
+        const backdrop = modal.querySelector('[data-modal-backdrop]');
+        const panel = modal.querySelector('[data-modal-panel]');
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        requestAnimationFrame(() => {
+          backdrop.classList.remove('opacity-0');
+          backdrop.classList.add('opacity-100');
+          panel.classList.remove('translate-y-full', 'sm:translate-y-4', 'sm:opacity-0');
+          panel.classList.add('translate-y-0', 'sm:translate-y-0', 'sm:opacity-100');
+        });
+      }
+
+      function closeModal(modal) {
+        if (!modal) return;
+        const backdrop = modal.querySelector('[data-modal-backdrop]');
+        const panel = modal.querySelector('[data-modal-panel]');
+
+        backdrop.classList.remove('opacity-100');
+        backdrop.classList.add('opacity-0');
+        panel.classList.remove('translate-y-0', 'sm:translate-y-0', 'sm:opacity-100');
+        panel.classList.add('translate-y-full', 'sm:translate-y-4', 'sm:opacity-0');
+
+        setTimeout(() => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          if (activeModal === modal) {
+            activeModal = null;
+            document.body.style.overflow = '';
+          }
+        }, 280);
+      }
+
+      document.querySelectorAll('[data-modal-open]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-modal-open');
+          openModal(document.getElementById(targetId));
+        });
+      });
+
+      document.querySelectorAll('.app-modal').forEach(modal => {
+        const backdrop = modal.querySelector('[data-modal-backdrop]');
+        backdrop.addEventListener('click', () => closeModal(modal));
+
+        modal.querySelectorAll('[data-modal-close]').forEach(closeBtn => {
+          closeBtn.addEventListener('click', () => closeModal(modal));
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && activeModal) {
+          closeModal(activeModal);
+        }
+      });
+    });
+  </script>
 </body>
 </html>
