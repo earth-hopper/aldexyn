@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ja" class="text-[17px]">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>湯殿山スキー場</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alpine: '#0B1320',
+            glacier: '#0284C7',
+            glacierBright: '#38BDF8',
+            snow: '#F8FAFC',
+            mist: '#F1F5F9',
+            ink: '#0F172A',
+            slateText: '#1E293B',
+            subText: '#475569'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+            eng: ['"Inter"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { -webkit-tap-highlight-color: transparent; }
+    body {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: "palt";
+      line-height: 1.6;
+    }
+
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23475569' stroke-width='2.4'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      background-size: 1.05rem;
+    }
+
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] { -moz-appearance: textfield; }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased flex justify-center selection:bg-glacier selection:text-white">
+
+  <!-- 共通アイコン定義 -->
+  <svg class="hidden" aria-hidden="true">
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <rect x="3" y="4" width="18" height="18" rx="3" ry="3"></rect>
+      <line x1="16" y1="2" x2="16" y2="6"></line>
+      <line x1="8" y1="2" x2="8" y2="6"></line>
+      <line x1="3" y1="10" x2="21" y2="10"></line>
+    </symbol>
+  </svg>
+
+  <div class="w-full max-w-md bg-white min-h-screen shadow-xl relative overflow-x-hidden pb-[calc(6.5rem+env(safe-area-inset-bottom))]">
+
+    <!-- =====================================================================
+         1. HERO：対象スキー場ビジュアル（temp.webp）＋ 施設名・利用日
+    ====================================================================== -->
+    <header class="relative bg-white">
+      <div class="relative h-56 w-full overflow-hidden bg-alpine">
+        <img src="temp.webp" alt="湯殿山スキー場のゲレンデ風景"
+             class="w-full h-full object-cover object-center">
+        <!-- 上部視認性確保＆白背景へのシームレスなグラデーション融合 -->
+        <div class="absolute inset-0 bg-gradient-to-b from-alpine/35 via-transparent to-white"></div>
+        <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white via-white/95 to-transparent"></div>
+
+        <!-- 戻るボタン（一覧画面の丸ボタンと統一） -->
+        <button type="button" onclick="history.back()" aria-label="施設一覧へ戻る"
+                class="absolute top-4 left-5 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-white backdrop-blur-md text-ink shadow-[0_4px_14px_rgba(11,19,32,0.14)] flex items-center justify-center transition-all active:scale-95">
+          <svg class="w-5 h-5" aria-hidden="true"><use href="#icon-chevron-left"/></svg>
+        </button>
+
+        <!-- スキー場名 ＆ ご利用日 -->
+        <div class="absolute bottom-1 left-5 right-5 z-10">
+          <div class="flex items-center gap-2 mb-1.5">
+            <span class="font-eng text-[11px] font-extrabold tracking-[0.2em] text-glacier uppercase">SNOW</span>
+            <span class="w-1 h-1 rounded-full bg-slate-300" aria-hidden="true"></span>
+            <span class="inline-flex items-center gap-1 text-[12px] font-bold text-subText">
+              <svg class="w-3.5 h-3.5 text-glacier" aria-hidden="true"><use href="#icon-calendar"/></svg>
+              <span>ご利用日：</span>
+              <time datetime="2026-12-09" class="font-eng font-extrabold text-ink tabular-nums">2026/12/09</time>
+            </span>
+          </div>
+
+          <h1 class="text-[24px] font-black text-ink leading-tight tracking-tight">
+            湯殿山スキー場
+          </h1>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================================================
+         MAIN CONTENT（枠線・カードなし／余白と極細ヘアラインのみ）
+    ====================================================================== -->
+    <main class="divide-y divide-slate-100">
+
+      <!-- 2. チケット選択 -->
+      <section class="px-5 pt-6 pb-8" aria-labelledby="section-ticket">
+        <div class="flex items-baseline justify-between mb-3">
+          <label for="adult-ticket-select" id="section-ticket" class="text-[17px] font-black text-ink tracking-tight">
+            チケット
+          </label>
+          <span id="adult-price-label" class="font-eng text-[18px] font-black text-ink tabular-nums">¥4,300</span>
+        </div>
+
+        <!-- 券種セレクト -->
+        <select id="adult-ticket-select"
+                class="w-full bg-mist/80 hover:bg-mist focus:bg-white border border-slate-200/80 focus:border-glacier focus:ring-2 focus:ring-glacier/15 rounded-2xl px-4 py-3.5 pr-10 text-[15px] font-bold text-ink outline-none transition-all">
+          <option value="4300" data-deposit="0" data-child-price="2500">
+            湯殿山スキー場 リフト1日券
+          </option>
+          <option value="3200" data-deposit="0" data-child-price="1900">
+            湯殿山スキー場 リフト半日券
+          </option>
+          <option value="4800" data-deposit="500" data-child-price="2500">
+            湯殿山スキー場 ICカード1日券（デポジット込）
+          </option>
+        </select>
+
+        <!-- 子供券オプション（最大2枚まで） -->
+        <div class="mt-6 pt-6 border-t border-slate-100 flex items-center justify-between gap-4">
+          <div>
+            <p class="text-[15px] font-bold text-ink">子供券を一緒に購入</p>
+            <p class="text-[12px] font-medium text-subText mt-0.5">
+              2枚まで・単価 <span id="child-unit-price" class="font-eng font-bold text-slateText tabular-nums">¥2,500</span>
+            </p>
+          </div>
+
+          <div class="flex items-center gap-3 shrink-0">
+            <button type="button" id="child-minus-btn" disabled aria-label="子供券を減らす"
+                    class="w-10 h-10 rounded-full bg-mist hover:bg-slate-200/80 text-ink font-bold text-lg flex items-center justify-center transition-all active:scale-90 disabled:opacity-30 disabled:pointer-events-none">
+              −
+            </button>
+            <span id="child-count-display" class="w-5 text-center font-eng text-[18px] font-black text-ink tabular-nums">0</span>
+            <button type="button" id="child-plus-btn" aria-label="子供券を増やす"
+                    class="w-10 h-10 rounded-full bg-glacier hover:bg-[#0369A1] text-white font-bold text-lg flex items-center justify-center transition-all active:scale-90 disabled:opacity-30 disabled:pointer-events-none">
+              ＋
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. お支払方法 -->
+      <section class="px-5 py-8" aria-labelledby="section-payment">
+        <h2 id="section-payment" class="text-[17px] font-black text-ink tracking-tight mb-3">お支払方法</h2>
+
+        <div class="divide-y divide-slate-100 -mx-5" role="radiogroup" aria-labelledby="section-payment">
+          <!-- クレジットカード -->
+          <label class="payment-option flex items-center justify-between px-5 py-4 bg-glacier/[0.04] cursor-pointer transition-colors">
+            <input type="radio" name="payment_method" value="card" checked class="sr-only">
+            <div class="flex items-center gap-3.5">
+              <span class="radio-dot w-5 h-5 rounded-full border-2 border-glacier flex items-center justify-center shrink-0 transition-colors">
+                <span class="w-2.5 h-2.5 rounded-full bg-glacier transition-transform scale-100"></span>
+              </span>
+              <div>
+                <p class="text-[15px] font-bold text-ink">クレジットカード</p>
+                <p class="font-eng text-[11px] font-bold text-subText tracking-wide mt-0.5">
+                  VISA / Mastercard / JCB / AMEX / Diners
+                </p>
+              </div>
+            </div>
+          </label>
+
+          <!-- PayPay -->
+          <label class="payment-option flex items-center justify-between px-5 py-4 hover:bg-snow cursor-pointer transition-colors">
+            <input type="radio" name="payment_method" value="paypay" class="sr-only">
+            <div class="flex items-center gap-3.5">
+              <span class="radio-dot w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors">
+                <span class="w-2.5 h-2.5 rounded-full bg-glacier transition-transform scale-0"></span>
+              </span>
+              <span class="text-[15px] font-bold text-ink">PayPay</span>
+            </div>
+            <span class="font-eng text-[13px] font-black text-[#FF0033] tracking-tight">PayPay</span>
+          </label>
+
+          <!-- 楽天ペイ -->
+          <label class="payment-option flex items-center justify-between px-5 py-4 hover:bg-snow cursor-pointer transition-colors">
+            <input type="radio" name="payment_method" value="rakuten" class="sr-only">
+            <div class="flex items-center gap-3.5">
+              <span class="radio-dot w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors">
+                <span class="w-2.5 h-2.5 rounded-full bg-glacier transition-transform scale-0"></span>
+              </span>
+              <span class="text-[15px] font-bold text-ink">楽天ペイ</span>
+            </div>
+            <span class="font-eng text-[13px] font-black text-[#BF0000] tracking-tight">R Pay</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- 4. 使用マイル -->
+      <section class="px-5 py-8" aria-labelledby="section-miles">
+        <div class="flex items-baseline justify-between mb-4">
+          <h2 id="section-miles" class="text-[17px] font-black text-ink tracking-tight">使用マイル</h2>
+          <p class="text-[13px] font-bold text-subText">
+            保有：<span class="font-eng text-[17px] font-black text-ink tabular-nums">500</span> <span class="font-eng text-glacier font-extrabold">M</span>
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <div class="relative flex-1">
+            <input type="number" id="mile-input" inputmode="numeric" min="0" max="500" placeholder="0"
+                   class="w-full bg-mist/80 focus:bg-white border border-slate-200/80 focus:border-glacier focus:ring-2 focus:ring-glacier/15 rounded-2xl px-4 py-3.5 pr-14 font-eng text-[18px] font-black text-ink tabular-nums outline-none transition-all">
+            <span class="absolute right-4 top-1/2 -translate-y-1/2 text-[12px] font-bold text-subText pointer-events-none">マイル</span>
+          </div>
+
+          <button type="button" id="use-all-miles-btn" aria-pressed="false"
+                  class="px-4 py-3.5 rounded-2xl bg-alpine hover:bg-slate-800 text-white font-bold text-[13px] transition-all active:scale-95 shrink-0">
+            全て使用
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between mt-2.5">
+          <p class="text-[12px] font-medium text-subText">※1マイル＝1円（デポジットには使用不可）</p>
+          <button type="button" id="clear-miles-btn" class="hidden text-[12px] font-bold text-glacier hover:opacity-75">
+            クリア
+          </button>
+        </div>
+      </section>
+
+      <!-- 5. 決済明細 -->
+      <section class="px-5 py-8 bg-snow/70" aria-labelledby="section-summary">
+        <dl class="space-y-2.5 text-[14px]">
+          <div class="flex items-center justify-between">
+            <dt class="text-subText font-medium">チケット（A）</dt>
+            <dd id="summary-ticket" class="font-eng font-bold text-ink tabular-nums">¥4,300</dd>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <dt class="text-subText font-medium">デポジット（B）</dt>
+            <dd id="summary-deposit" class="font-eng font-bold text-ink tabular-nums">¥0</dd>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <dt class="text-subText font-medium">使用マイル（C）</dt>
+            <dd id="summary-used-miles" class="font-eng font-bold text-subText tabular-nums">0 マイル</dd>
+          </div>
+        </dl>
+
+        <div class="my-5 border-t border-slate-200/70"></div>
+
+        <div class="flex items-baseline justify-between mb-2.5">
+          <span class="text-[15px] font-black text-ink">決済金額（A+B-C）</span>
+          <span id="summary-total" class="font-eng text-[30px] leading-none font-black text-glacier tabular-nums">¥4,300</span>
+        </div>
+
+        <div class="flex items-center justify-between text-[13px]">
+          <span class="text-subText font-medium">獲得マイル（お支払い額の20%）</span>
+          <span class="font-eng font-black text-ink tabular-nums">+<span id="summary-earned-miles">860</span> M</span>
+        </div>
+      </section>
+
+      <!-- 6. チケット購入のご注意 -->
+      <section class="px-5 py-8" aria-labelledby="section-terms">
+        <h2 id="section-terms" class="text-[15px] font-black text-ink mb-3.5">チケット購入のご注意</h2>
+
+        <ul class="space-y-2 text-[13px] text-subText font-medium leading-[1.7] mb-6">
+          <li>※ チケットは購入当日のみ有効です。</li>
+          <li>※ 予約が必要な施設は、ご予約後にご購入ください。</li>
+          <li>※ チケットはクーリングオフ制度の適用対象外です。</li>
+          <li>※ 一部の施設でデポジットが必要ですが、ご利用後に窓口で返金できます。なお、デポジットはマイルで支払うことはできません。</li>
+        </ul>
+
+        <!-- 了解しましたチェック -->
+        <label for="agree-checkbox"
+               class="inline-flex items-center gap-3 py-1.5 cursor-pointer select-none">
+          <input type="checkbox" id="agree-checkbox" class="peer sr-only">
+          <span class="w-6 h-6 rounded-lg border-2 border-slate-300 peer-checked:border-glacier peer-checked:bg-glacier text-white flex items-center justify-center transition-all shrink-0">
+            <svg class="w-4 h-4" aria-hidden="true"><use href="#icon-check"/></svg>
+          </span>
+          <span class="text-[15px] font-black text-ink">了解しました</span>
+        </label>
+
+        <p class="mt-5 text-[12px] font-medium text-amber-700 leading-relaxed">
+          ※ 支払い処理中に画面を閉じるなどで中断された場合、購入となりませんのでご注意ください。
+        </p>
+      </section>
+
+    </main>
+
+    <!-- =====================================================================
+         FLOATING DOCK：追従決済バー（一覧画面のドックとトーンを統一）
+    ====================================================================== -->
+    <div class="fixed bottom-0 inset-x-0 z-40 pointer-events-none flex justify-center px-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))]">
+      <div class="pointer-events-auto w-full max-w-[calc(28rem-2rem)] bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-2xl p-2.5 pl-4 shadow-[0_12px_32px_rgba(11,19,32,0.14)] flex items-center justify-between gap-3">
+        <div class="shrink-0">
+          <span class="block text-[10px] font-bold text-subText leading-none">お支払い合計</span>
+          <span id="footer-total" class="block font-eng text-[22px] font-black text-ink tabular-nums leading-tight mt-0.5">¥4,300</span>
+        </div>
+
+        <button type="button" id="submit-payment-btn" disabled
+                class="flex-1 py-3.5 px-5 rounded-xl bg-glacier hover:bg-[#0369A1] disabled:bg-mist disabled:text-slate-400 text-white font-black text-[15px] shadow-[0_6px_16px_rgba(2,132,199,0.22)] disabled:shadow-none transition-all active:scale-[0.98] disabled:cursor-not-allowed">
+          支払いへ進む
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- =====================================================================
+       MODAL：決済遷移ボトムシート
+  ====================================================================== -->
+  <div id="processing-modal" role="dialog" aria-modal="true" aria-labelledby="processing-modal-title"
+       class="app-modal fixed inset-0 z-50 hidden items-end sm:items-center justify-center">
+    <div data-modal-backdrop class="fixed inset-0 bg-alpine/60 backdrop-blur-xs transition-opacity opacity-0"></div>
+
+    <div data-modal-panel
+         class="relative z-10 w-full max-w-md bg-white rounded-t-3xl sm:rounded-3xl p-6 pb-[calc(2rem+env(safe-area-inset-bottom))] shadow-2xl transform translate-y-full sm:translate-y-4 sm:opacity-0 transition-all duration-300 ease-out text-center">
+      <div class="w-10 h-1 bg-slate-200 rounded-full mx-auto mb-5 sm:hidden"></div>
+
+      <div class="w-12 h-12 rounded-2xl bg-glacier/10 text-glacier mx-auto mb-4 flex items-center justify-center">
+        <svg class="w-6 h-6 animate-spin" fill="none" viewBox="0 0 24 24">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3"></circle>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+        </svg>
+      </div>
+
+      <h3 id="processing-modal-title" class="text-[19px] font-black text-ink mb-2">決済画面へ移動しています</h3>
+      <p id="processing-detail" class="text-[14px] text-subText font-medium leading-relaxed mb-6">
+        画面を閉じずにそのままお待ちください。
+      </p>
+
+      <button type="button" data-modal-close
+              class="w-full py-4 rounded-full bg-alpine hover:bg-slate-800 text-white font-black text-base transition-colors active:scale-[0.98]">
+        閉じる
+      </button>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const MAX_OWNED_MILES = 500;
+      const MAX_CHILD_TICKETS = 2;
+      let childCount = 0;
+
+      const adultSelect = document.getElementById('adult-ticket-select');
+      const adultPriceLabel = document.getElementById('adult-price-label');
+      const childUnitPriceEl = document.getElementById('child-unit-price');
+      const childMinusBtn = document.getElementById('child-minus-btn');
+      const childPlusBtn = document.getElementById('child-plus-btn');
+      const childCountDisplay = document.getElementById('child-count-display');
+
+      const paymentRadios = document.querySelectorAll('input[name="payment_method"]');
+      const mileInput = document.getElementById('mile-input');
+      const useAllMilesBtn = document.getElementById('use-all-miles-btn');
+      const clearMilesBtn = document.getElementById('clear-miles-btn');
+
+      const summaryTicket = document.getElementById('summary-ticket');
+      const summaryDeposit = document.getElementById('summary-deposit');
+      const summaryUsedMiles = document.getElementById('summary-used-miles');
+      const summaryTotal = document.getElementById('summary-total');
+      const summaryEarnedMiles = document.getElementById('summary-earned-miles');
+      const footerTotal = document.getElementById('footer-total');
+
+      const agreeCheckbox = document.getElementById('agree-checkbox');
+      const submitBtn = document.getElementById('submit-payment-btn');
+
+      const formatYen = (num) => `¥${num.toLocaleString('ja-JP')}`;
+
+      const recalculate = () => {
+        const selectedOption = adultSelect.options[adultSelect.selectedIndex];
+        const adultTotalWithDeposit = Number(selectedOption.value);
+        const deposit = Number(selectedOption.dataset.deposit || 0);
+        const adultTicketOnly = adultTotalWithDeposit - deposit;
+        const childUnitPrice = Number(selectedOption.dataset.childPrice || 2500);
+
+        adultPriceLabel.textContent = formatYen(adultTotalWithDeposit);
+        childUnitPriceEl.textContent = formatYen(childUnitPrice);
+
+        childCountDisplay.textContent = childCount;
+        childMinusBtn.disabled = childCount <= 0;
+        childPlusBtn.disabled = childCount >= MAX_CHILD_TICKETS;
+
+        const childSubtotal = childUnitPrice * childCount;
+        const ticketAmountA = adultTicketOnly + childSubtotal;
+        const depositAmountB = deposit;
+
+        const maxUsableMiles = Math.min(MAX_OWNED_MILES, ticketAmountA);
+        let usedMilesC = parseInt(mileInput.value, 10);
+        if (isNaN(usedMilesC) || usedMilesC < 0) usedMilesC = 0;
+        if (usedMilesC > maxUsableMiles) {
+          usedMilesC = maxUsableMiles;
+          mileInput.value = usedMilesC;
+        }
+
+        clearMilesBtn.classList.toggle('hidden', usedMilesC === 0);
+
+        const isAllApplied = usedMilesC === maxUsableMiles && maxUsableMiles > 0;
+        useAllMilesBtn.setAttribute('aria-pressed', String(isAllApplied));
+        useAllMilesBtn.textContent = isAllApplied ? '適用中' : '全て使用';
+        useAllMilesBtn.classList.toggle('bg-glacier', isAllApplied);
+        useAllMilesBtn.classList.toggle('bg-alpine', !isAllApplied);
+
+        const finalPayment = Math.max(0, ticketAmountA + depositAmountB - usedMilesC);
+        const earnedMiles = Math.floor(finalPayment * 0.2);
+
+        summaryTicket.textContent = formatYen(ticketAmountA);
+        summaryDeposit.textContent = formatYen(depositAmountB);
+        summaryUsedMiles.textContent = usedMilesC > 0 ? `- ${usedMilesC.toLocaleString('ja-JP')} マイル` : '0 マイル';
+        summaryUsedMiles.classList.toggle('text-glacier', usedMilesC > 0);
+        summaryUsedMiles.classList.toggle('text-subText', usedMilesC === 0);
+
+        summaryTotal.textContent = formatYen(finalPayment);
+        summaryEarnedMiles.textContent = earnedMiles.toLocaleString('ja-JP');
+        footerTotal.textContent = formatYen(finalPayment);
+      };
+
+      adultSelect.addEventListener('change', recalculate);
+
+      childMinusBtn.addEventListener('click', () => {
+        if (childCount > 0) {
+          childCount--;
+          recalculate();
+        }
+      });
+
+      childPlusBtn.addEventListener('click', () => {
+        if (childCount < MAX_CHILD_TICKETS) {
+          childCount++;
+          recalculate();
+        }
+      });
+
+      mileInput.addEventListener('input', recalculate);
+
+      useAllMilesBtn.addEventListener('click', () => {
+        const selectedOption = adultSelect.options[adultSelect.selectedIndex];
+        const deposit = Number(selectedOption.dataset.deposit || 0);
+        const adultTicketOnly = Number(selectedOption.value) - deposit;
+        const childSubtotal = Number(selectedOption.dataset.childPrice || 2500) * childCount;
+        const maxUsable = Math.min(MAX_OWNED_MILES, adultTicketOnly + childSubtotal);
+
+        mileInput.value = maxUsable;
+        recalculate();
+      });
+
+      clearMilesBtn.addEventListener('click', () => {
+        mileInput.value = '';
+        recalculate();
+      });
+
+      paymentRadios.forEach(radio => {
+        radio.addEventListener('change', () => {
+          document.querySelectorAll('.payment-option').forEach(label => {
+            const input = label.querySelector('input');
+            const dotOuter = label.querySelector('.radio-dot');
+            const dotInner = dotOuter.querySelector('span');
+
+            if (input.checked) {
+              label.classList.add('bg-glacier/[0.04]');
+              label.classList.remove('hover:bg-snow');
+              dotOuter.classList.replace('border-slate-300', 'border-glacier');
+              dotInner.classList.replace('scale-0', 'scale-100');
+            } else {
+              label.classList.remove('bg-glacier/[0.04]');
+              label.classList.add('hover:bg-snow');
+              dotOuter.classList.replace('border-glacier', 'border-slate-300');
+              dotInner.classList.replace('scale-100', 'scale-0');
+            }
+          });
+        });
+      });
+
+      agreeCheckbox.addEventListener('change', () => {
+        submitBtn.disabled = !agreeCheckbox.checked;
+      });
+
+      let activeModal = null;
+
+      const openModal = (modal) => {
+        if (!modal) return;
+        activeModal = modal;
+        document.body.style.overflow = 'hidden';
+
+        const backdrop = modal.querySelector('[data-modal-backdrop]');
+        const panel = modal.querySelector('[data-modal-panel]');
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        requestAnimationFrame(() => {
+          backdrop.classList.replace('opacity-0', 'opacity-100');
+          panel.classList.remove('translate-y-full', 'sm:translate-y-4', 'sm:opacity-0');
+          panel.classList.add('translate-y-0', 'sm:translate-y-0', 'sm:opacity-100');
+        });
+      };
+
+      const closeModal = (modal) => {
+        if (!modal) return;
+        const backdrop = modal.querySelector('[data-modal-backdrop]');
+        const panel = modal.querySelector('[data-modal-panel]');
+
+        backdrop.classList.replace('opacity-100', 'opacity-0');
+        panel.classList.remove('translate-y-0', 'sm:translate-y-0', 'sm:opacity-100');
+        panel.classList.add('translate-y-full', 'sm:translate-y-4', 'sm:opacity-0');
+
+        setTimeout(() => {
+          modal.classList.replace('flex', 'hidden');
+          if (activeModal === modal) {
+            activeModal = null;
+            document.body.style.overflow = '';
+          }
+        }, 280);
+      };
+
+      document.querySelectorAll('.app-modal').forEach(modal => {
+        modal.querySelector('[data-modal-backdrop]').addEventListener('click', () => closeModal(modal));
+        modal.querySelectorAll('[data-modal-close]').forEach(btn => btn.addEventListener('click', () => closeModal(modal)));
+      });
+
+      submitBtn.addEventListener('click', () => {
+        if (submitBtn.disabled) return;
+        const methodMap = { card: 'クレジットカード', paypay: 'PayPay', rakuten: '楽天ペイ' };
+        const selectedMethod = document.querySelector('input[name="payment_method"]:checked').value;
+        document.getElementById('processing-detail').textContent =
+          `${methodMap[selectedMethod]}決済（${footerTotal.textContent}）へ移動しています。画面を閉じずにお待ちください。`;
+        openModal(document.getElementById('processing-modal'));
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && activeModal) closeModal(activeModal);
+      });
+
+      recalculate();
+    });
+  </script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>提携施設 | アースホッパー（EARTH HOPPER）</title>
+  <title>提携施設</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,13 +22,11 @@
             mist: '#F1F5F9',
             ink: '#0F172A',
             slateText: '#1E293B',
-            subText: '#475569',
-            line: '#06C755',
-            lineHover: '#05B34C'
+            subText: '#475569'
           },
           fontFamily: {
             sans: ['"Noto Sans JP"', 'sans-serif'],
-            eng: ['"Inter"', 'sans-serif'],
+            eng: ['"Inter"', 'sans-serif']
           }
         }
       }
@@ -45,122 +43,128 @@
       line-height: 1.6;
     }
 
-    .tabular-nums { font-variant-numeric: tabular-nums; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .shine-effect::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%; width: 50%; height: 100%;
+      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(56,189,248,0.14) 50%, rgba(255,255,255,0) 100%);
+      transform: skewX(-20deg);
+      animation: shine 7s infinite;
+      pointer-events: none;
+    }
+    @keyframes shine {
+      0% { left: -100%; }
+      22% { left: 200%; }
+      100% { left: 200%; }
+    }
   </style>
 </head>
 <body class="font-sans text-ink antialiased flex justify-center selection:bg-glacier selection:text-white">
 
-  <div class="w-full max-w-md bg-white min-h-screen shadow-xl relative overflow-x-hidden pb-[calc(3rem+env(safe-area-inset-bottom))]">
+  <div class="w-full max-w-md bg-white min-h-screen shadow-xl relative overflow-x-hidden pb-[calc(6.5rem+env(safe-area-inset-bottom))]">
 
-    <!-- =====================================================================
-         1. HEADER：購入済みのチケット導線
-    ====================================================================== -->
-    <header class="px-5 pt-5 pb-6 bg-gradient-to-b from-mist/90 to-white border-b border-slate-200/70">
-      <a href="#"
-         class="w-full bg-white border border-slate-200/90 rounded-2xl py-4 px-5 shadow-[0_6px_18px_rgba(15,23,42,0.05)] hover:border-glacier/40 active:scale-[0.98] transition-all duration-200 flex items-center justify-between group min-h-[68px]">
-        <div class="flex items-center gap-3.5">
-          <div class="w-11 h-11 rounded-xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0 group-hover:bg-glacier group-hover:text-white transition-colors">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"></path>
-            </svg>
-          </div>
-          <div>
-            <span class="block text-base font-black text-ink leading-snug">購入済みのチケット</span>
-            <span class="block text-xs font-bold text-subText">利用開始・QR提示はこちら</span>
-          </div>
-        </div>
-        <svg class="w-5 h-5 text-slate-400 group-hover:text-glacier transition-colors" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+  <!-- 1. SEARCH & FILTERS -->
+  <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/70 px-5 pt-4 pb-3.5">
+    <!-- サーチバー ＋ マップボタン ＋ 注意事項ボタン -->
+    <div class="flex items-center gap-2 mb-3">
+      <div class="relative flex-1 min-w-0">
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z"></path>
+        </svg>
+        <input id="facilitySearch"
+              type="search"
+              placeholder="施設名で検索"
+              aria-label="施設名で検索"
+              class="w-full h-11 pl-10 pr-9 rounded-full bg-mist/90 border border-slate-200/80 text-[15px] font-medium text-ink placeholder:text-slate-400 focus:outline-none focus:bg-white focus:border-glacier focus:ring-2 focus:ring-glacier/15 transition-all">
+        <button id="clearSearchBtn" type="button" aria-label="検索ワードをクリア"
+                class="hidden w-6 h-6 rounded-full bg-slate-300/80 hover:bg-slate-400/80 text-white items-center justify-center absolute right-2.5 top-1/2 -translate-y-1/2 transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <a href="#" aria-label="マップで見る"
+        class="w-11 h-11 rounded-full bg-alpine hover:bg-slate-800 text-white shadow-[0_6px_16px_rgba(11,19,32,0.18)] flex items-center justify-center shrink-0 transition-all active:scale-95">
+        <svg class="w-5 h-5 text-glacierBright" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
         </svg>
       </a>
-    </header>
 
-    <!-- =====================================================================
-         2. MAIN：提携施設一覧 ＆ フィルター
-    ====================================================================== -->
-    <main class="px-5 pt-7">
-      <section>
-        <!-- セクション見出し ＋ 注意事項 ＋ マップボタン -->
-        <div class="flex items-end justify-between mb-5 gap-2">
-          <div>
-            <p class="font-eng text-xs font-bold tracking-[0.18em] text-glacier uppercase">PARTNER FIELDS</p>
-            <div class="flex items-center gap-2">
-              <h1 class="text-[22px] font-black text-ink leading-snug">提携施設</h1>
-              <button id="openModalBtn" type="button" aria-label="ご利用前の注意事項を見る"
-                      class="w-8 h-8 rounded-full bg-glacier/10 hover:bg-glacier/15 text-glacier flex items-center justify-center transition-colors active:scale-95">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                </svg>
-              </button>
-            </div>
-          </div>
+      <button id="openModalBtn" type="button" aria-label="ご利用前の注意事項を見る"
+              class="w-11 h-11 rounded-full bg-glacier/10 hover:bg-glacier/15 text-glacier flex items-center justify-center shrink-0 transition-colors active:scale-95">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+        </svg>
+      </button>
+    </div>
 
-          <a href="#"
-             class="min-h-[42px] bg-alpine hover:bg-slate-800 text-white rounded-full py-2 px-4 text-sm font-black shadow-[0_6px_16px_rgba(11,19,32,0.18)] active:scale-95 transition-all duration-200 inline-flex items-center gap-1.5 shrink-0">
-            <svg class="w-4 h-4 text-glacierBright" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
-            </svg>
-            <span>マップ</span>
-          </a>
-        </div>
+    <!-- フィルタータグ（カテゴリ ＆ エリア） -->
+    <div class="space-y-2">
+      <!-- カテゴリフィルター -->
+      <div id="category-filters" role="group" aria-label="スポーツカテゴリで絞り込み"
+          class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <button type="button" data-category="SNOW" data-filter-active="true" aria-pressed="true"
+                class="filter-pill shrink-0 min-h-[36px] bg-glacier text-white px-4 py-1.5 rounded-full text-xs font-extrabold font-eng tracking-wider shadow-xs transition-all active:scale-95">
+          SNOW
+        </button>
+        <button type="button" data-category="WAVE" data-filter-active="false" aria-pressed="false"
+                class="filter-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
+          WAVE
+        </button>
+        <button type="button" data-category="BIKE" data-filter-active="false" aria-pressed="false"
+                class="filter-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
+          BIKE
+        </button>
+        <button type="button" data-category="SUP" data-filter-active="false" aria-pressed="false"
+                class="filter-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
+          SUP
+        </button>
+        <button type="button" data-category="CLIMB" data-filter-active="false" aria-pressed="false"
+                class="filter-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
+          CLIMB
+        </button>
+      </div>
 
-        <!-- フィルタータグ（カテゴリ ＆ エリア） -->
-        <div class="space-y-3 mb-6">
-          <!-- カテゴリフィルター -->
-          <div id="category-filters" role="group" aria-label="スポーツカテゴリで絞り込み"
-               class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
-            <button type="button" data-filter-active="true"
-                    class="filter-pill shrink-0 min-h-[40px] bg-glacier text-white px-4 py-2 rounded-full text-xs font-extrabold font-eng tracking-wider shadow-xs transition-all active:scale-95">
-              SNOW
-            </button>
-            <button type="button" data-filter-active="false"
-                    class="filter-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
-              SURF
-            </button>
-            <button type="button" data-filter-active="false"
-                    class="filter-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
-              SUP
-            </button>
-            <button type="button" data-filter-active="false"
-                    class="filter-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
-              MTB
-            </button>
-            <button type="button" data-filter-active="false"
-                    class="filter-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-xs font-extrabold font-eng tracking-wider transition-all active:scale-95">
-              CLIMB
-            </button>
-          </div>
+      <!-- エリアフィルター（デフォルト：すべて） -->
+      <div id="area-filters" role="group" aria-label="エリアで絞り込み"
+          class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <button type="button" data-area="all" data-filter-active="true" aria-pressed="true"
+                class="area-pill shrink-0 min-h-[36px] bg-alpine text-white px-4 py-1.5 rounded-full text-[13px] font-bold shadow-xs transition-all active:scale-95">
+          すべて
+        </button>
+        <button type="button" data-area="hokkaido" data-filter-active="false" aria-pressed="false"
+                class="area-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-[13px] font-bold transition-all active:scale-95">
+          北海道
+        </button>
+        <button type="button" data-area="tohoku" data-filter-active="false" aria-pressed="false"
+                class="area-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-[13px] font-bold transition-all active:scale-95">
+          東北
+        </button>
+        <button type="button" data-area="kanto" data-filter-active="false" aria-pressed="false"
+                class="area-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-[13px] font-bold transition-all active:scale-95">
+          関東
+        </button>
+        <button type="button" data-area="shinetsu" data-filter-active="false" aria-pressed="false"
+                class="area-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-[13px] font-bold transition-all active:scale-95">
+          信越
+        </button>
+        <button type="button" data-area="west" data-filter-active="false" aria-pressed="false"
+                class="area-pill shrink-0 min-h-[36px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-1.5 rounded-full text-[13px] font-bold transition-all active:scale-95">
+          西日本
+        </button>
+      </div>
+    </div>
+  </div>
 
-          <!-- エリアフィルター -->
-          <div id="area-filters" role="group" aria-label="エリアで絞り込み"
-               class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
-            <button type="button" data-filter-active="false"
-                    class="area-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-[13px] font-bold transition-all active:scale-95">
-              北海道
-            </button>
-            <button type="button" data-filter-active="true"
-                    class="area-pill shrink-0 min-h-[40px] bg-alpine text-white px-4 py-2 rounded-full text-[13px] font-bold shadow-xs transition-all active:scale-95">
-              東北
-            </button>
-            <button type="button" data-filter-active="false"
-                    class="area-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-[13px] font-bold transition-all active:scale-95">
-              関東
-            </button>
-            <button type="button" data-filter-active="false"
-                    class="area-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-[13px] font-bold transition-all active:scale-95">
-              甲信越
-            </button>
-            <button type="button" data-filter-active="false"
-                    class="area-pill shrink-0 min-h-[40px] bg-white text-slateText border border-slate-200 hover:border-slate-300 px-4 py-2 rounded-full text-[13px] font-bold transition-all active:scale-95">
-              西日本
-            </button>
-          </div>
-        </div>
-
-        <!-- リストエリア（プレースホルダー） -->
-        <div class="bg-snow border-2 border-dashed border-slate-300/90 rounded-2xl h-80 flex flex-col items-center justify-center gap-2 text-subText font-bold text-[15px]">
+    <!-- 2. MAIN：スキー場リスト -->
+    <main class="px-5 pt-4">
+      <section aria-label="スキー場リスト">
+        <!-- リスト描画エリア -->
+        <div id="facilityList" class="bg-snow border-2 border-dashed border-slate-300/90 rounded-2xl h-96 flex flex-col items-center justify-center gap-2 text-subText font-bold text-[15px]">
           <svg class="w-8 h-8 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 19l6-11 4 7 3-5 5 9H3z"></path>
           </svg>
@@ -170,9 +174,33 @@
     </main>
   </div>
 
-  <!-- =====================================================================
-       MODAL：ご利用前の注意事項モーダル（マイページとデザイン・挙動を統一）
-  ====================================================================== -->
+  <!-- FLOATING DOCK：購入済みのチケット導線 -->
+  <div class="fixed bottom-0 inset-x-0 z-40 pointer-events-none flex justify-center px-4 pb-[calc(0.875rem+env(safe-area-inset-bottom))]">
+    <a href="#"
+       class="pointer-events-auto relative overflow-hidden shine-effect w-full max-w-[calc(28rem-2rem)] bg-gradient-to-br from-alpine via-[#10233E] to-[#024E7A] text-white border border-white/15 rounded-2xl py-3 px-4 shadow-[0_14px_32px_rgba(11,19,32,0.28)] active:scale-[0.98] transition-all duration-200 flex items-center justify-between group">
+      <div class="absolute -right-8 -bottom-8 w-28 h-28 bg-glacierBright/20 rounded-full blur-xl pointer-events-none"></div>
+
+      <div class="flex items-center gap-3 relative z-10">
+        <div class="w-10 h-10 rounded-xl bg-glacier text-white flex items-center justify-center shrink-0 shadow-xs">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"></path>
+          </svg>
+        </div>
+        <div>
+          <span class="block text-[15px] font-black text-white leading-tight">購入済みのチケット</span>
+          <span class="block text-[11px] font-bold text-glacierBright mt-0.5">利用開始・QR提示はこちら</span>
+        </div>
+      </div>
+
+      <div class="relative z-10 w-8 h-8 rounded-full bg-white/10 group-hover:bg-glacier flex items-center justify-center transition-colors shrink-0">
+        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+        </svg>
+      </div>
+    </a>
+  </div>
+
+  <!-- MODAL：ご利用前の注意事項モーダル -->
   <div id="noticeModal" role="dialog" aria-modal="true" aria-labelledby="notice-modal-title"
        class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center">
     <div id="noticeModalBackdrop" class="fixed inset-0 bg-alpine/60 backdrop-blur-xs transition-opacity opacity-0"></div>
@@ -195,7 +223,6 @@
       </div>
 
       <ul class="space-y-4 divide-y divide-slate-200/70 mb-6">
-        <!-- 注意事項 1 -->
         <li class="flex items-start gap-3.5 pt-4 first:pt-0">
           <div class="w-11 h-11 rounded-2xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0 mt-0.5">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
@@ -211,7 +238,6 @@
           </div>
         </li>
 
-        <!-- 注意事項 2 -->
         <li class="flex items-start gap-3.5 pt-4">
           <div class="w-11 h-11 rounded-2xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0 mt-0.5">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
@@ -230,7 +256,6 @@
           </div>
         </li>
 
-        <!-- 注意事項 3 -->
         <li class="flex items-start gap-3.5 pt-4">
           <div class="w-11 h-11 rounded-2xl bg-glacier/10 text-glacier flex items-center justify-center shrink-0 mt-0.5">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
@@ -240,13 +265,13 @@
           <div>
             <strong class="text-base font-black text-ink block mb-0.5">窓口公式価格に準拠</strong>
             <span class="text-[14px] text-subText font-medium leading-relaxed block">
-              お支払い金額から<span class="text-glacier font-black">最大20%のマイルバック</span>が貯まります。
+              お支払い金額から<span class="text-glacier font-black">スキー場は一律20%のマイル</span>が貯まります。
             </span>
           </div>
         </li>
       </ul>
 
-      <button id="closeModalBtn" type="button" data-modal-close
+      <button type="button" data-modal-close
               class="w-full py-4 rounded-full bg-alpine hover:bg-slate-800 text-white font-black text-base transition-colors active:scale-[0.98]">
         確認して閉じる
       </button>
@@ -255,7 +280,7 @@
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      // 1. 注意事項モーダル制御（マイページと統一）
+      // 1. 注意事項モーダル制御
       const modal = document.getElementById('noticeModal');
       const backdrop = document.getElementById('noticeModalBackdrop');
       const panel = document.getElementById('modalContent');
@@ -292,7 +317,6 @@
         }, 280);
       };
 
-      // 初回表示時にモーダルを開く
       openModal();
 
       openBtn.addEventListener('click', openModal);
@@ -304,7 +328,24 @@
         if (e.key === 'Escape' && isModalOpen) closeModal();
       });
 
-      // 2. フィルターピルの選択状態切り替え
+      // 2. サーチバーのクリアボタン制御
+      const searchInput = document.getElementById('facilitySearch');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+      const toggleClearBtn = () => {
+        const hasValue = searchInput.value.length > 0;
+        clearSearchBtn.classList.toggle('hidden', !hasValue);
+        clearSearchBtn.classList.toggle('flex', hasValue);
+      };
+
+      searchInput.addEventListener('input', toggleClearBtn);
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        toggleClearBtn();
+        searchInput.focus();
+      });
+
+      // 3. フィルターピルの選択状態切り替え
       const setupFilterGroup = (selector, activeClasses) => {
         const pills = document.querySelectorAll(selector);
         const inactiveClasses = ['bg-white', 'text-slateText', 'border', 'border-slate-200', 'hover:border-slate-300'];
@@ -313,10 +354,12 @@
           pill.addEventListener('click', () => {
             pills.forEach(p => {
               p.setAttribute('data-filter-active', 'false');
+              p.setAttribute('aria-pressed', 'false');
               p.classList.remove(...activeClasses);
               p.classList.add(...inactiveClasses);
             });
             pill.setAttribute('data-filter-active', 'true');
+            pill.setAttribute('aria-pressed', 'true');
             pill.classList.remove(...inactiveClasses);
             pill.classList.add(...activeClasses);
           });
