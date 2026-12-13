@@ -7,6 +7,7 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"7HY77xVRiQznkXjayTXiG4",debug:true});</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>アースホッパー | まだ知らない、最高の雪山へ。全国約50のスキー場を巡るLINEリフト券</title>
@@ -171,6 +172,10 @@
         "description": "登録・アプリ不要。全国約50の提携スキー場のリフト券をLINEひとつで買えて、一律20%マイル還元されるリフト券購入プラットフォーム。",
         "isPartOf": { "@id": "https://www.hopper.earth/#website" },
         "about": { "@id": "https://www.hopper.earth/#service" },
+        "hasPart": [
+          { "@id": "https://www.hopper.earth/lift-tickets-guide.html#article" },
+          { "@id": "https://www.hopper.earth/ski-flexibility-guide.html#article" }
+        ],
         "inLanguage": "ja"
       },
       {
@@ -194,7 +199,7 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "なぜ当日窓口価格と同じなのに一律20%も還元されるのですか？",
+            "name": "なぜ窓口価格と同じなのに一律20%も還元されるのですか？",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "いつも同じスキー場だけでなく、まだ知らない雪山へ足を運ぶきっかけをつくり、日本中のゲレンデを巡る楽しさを広げるためです。各施設につき年2回まで利用できる周遊パスとして提携スキー場と連携することで、一律20%還元を実現しています。"
@@ -708,7 +713,7 @@
     <!-- =====================================================================
          7. FAQ
     ====================================================================== -->
-    <section id="faq" class="py-16 sm:py-24 md:py-28 bg-snow reveal">
+    <section id="faq" class="py-16 sm:py-24 md:py-28 bg-snow border-b border-slate-200/80 reveal">
       <div class="max-w-3xl mx-auto px-5 sm:px-8">
         <div class="mb-10 sm:mb-12">
           <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-2">Q&amp;A</p>
@@ -794,6 +799,69 @@
     </section>
 
     <!-- =====================================================================
+         7.5 HOPPING GUIDES：ユースケース別のリフト券購入ガイド導線
+    ====================================================================== -->
+    <section id="guides" class="py-14 sm:py-20 md:py-24 bg-white border-b border-slate-200/80 reveal">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-8 sm:mb-10">
+          <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-2">HOPPING GUIDES</p>
+          <h2 class="text-[26px] sm:text-3xl md:text-4xl font-black text-ink leading-[1.3] tracking-tight mb-2.5">
+            あなたにぴったりの、<br class="sm:hidden">雪山の巡り方
+          </h2>
+          <p class="text-[15px] sm:text-base text-slateText leading-relaxed">
+            窓口券・早割・シーズン券など、他のリフト券と比べた賢い選び方をまとめました。
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-5 sm:gap-6">
+          <!-- ガイドカード1：経済性 -->
+          <a href="lift-tickets-guide.html"
+             class="group bg-snow hover:bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 hover:border-glacier shadow-sm hover:shadow-[0_12px_32px_rgba(2,132,199,0.1)] transition-all flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-glacier/10 text-glacier text-xs font-bold mb-4">
+                <span class="font-eng tracking-wider">ECONOMY</span>
+                <span>／</span>
+                <span>おトクに滑る</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-black text-ink group-hover:text-glacier transition-colors leading-snug mb-3">
+                早割を買い逃したら？シーズン中にリフト券をおトクに買う方法
+              </h3>
+              <p class="text-sm sm:text-[15px] text-slateText leading-[1.75] mb-6">
+                窓口券・オンライン券・シーズン券と徹底比較。先払いなしで実質20%分おトクに滑る賢い買い方を解説します。
+              </p>
+            </div>
+            <div class="inline-flex items-center gap-1.5 text-sm font-black text-glacier">
+              <span>ガイドを読む</span>
+              <svg class="w-4 h-4 fill-none stroke-current transition-transform group-hover:translate-x-1" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+            </div>
+          </a>
+
+          <!-- ガイドカード2：柔軟性 -->
+          <a href="ski-flexibility-guide.html"
+             class="group bg-snow hover:bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 hover:border-glacier shadow-sm hover:shadow-[0_12px_32px_rgba(2,132,199,0.1)] transition-all flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-glacier/10 text-glacier text-xs font-bold mb-4">
+                <span class="font-eng tracking-wider">FLEXIBILITY</span>
+                <span>／</span>
+                <span>自由に巡る</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-black text-ink group-hover:text-glacier transition-colors leading-snug mb-3">
+                雪や天気でスキー場を選びたい人へ｜複数の山を自由に巡る買い方
+              </h3>
+              <p class="text-sm sm:text-[15px] text-slateText leading-[1.75] mb-6">
+                「直前まで行き先を決めたくない」「最高の雪を追いかけたい」人へ。未使用リスクゼロで全国約50の山を巡る方法。
+              </p>
+            </div>
+            <div class="inline-flex items-center gap-1.5 text-sm font-black text-glacier">
+              <span>ガイドを読む</span>
+              <svg class="w-4 h-4 fill-none stroke-current transition-transform group-hover:translate-x-1" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
          8. CLOSING
     ====================================================================== -->
     <section class="py-16 sm:py-24 md:py-28 bg-alpine text-white text-center reveal">
@@ -863,7 +931,9 @@
       </div>
 
       <div class="flex flex-col sm:flex-row items-center gap-6 sm:gap-8">
-        <nav aria-label="フッターナビゲーション" class="flex flex-wrap justify-center items-center gap-6 text-sm font-bold text-slateText">
+        <nav aria-label="フッターナビゲーション" class="flex flex-wrap justify-center items-center gap-x-6 gap-y-3 text-sm font-bold text-slateText">
+          <a href="lift-tickets-guide.html" class="hover:text-ink transition-colors">おトクに買う方法</a>
+          <a href="ski-flexibility-guide.html" class="hover:text-ink transition-colors">自由に巡る買い方</a>
           <a href="https://prtimes.jp/main/html/searchrlp/company_id/58215" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">お知らせ</a>
           <a href="https://note.com/earthhopper" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">ブログ</a>
           <a href="terms.html" class="hover:text-ink transition-colors">利用規約</a>
