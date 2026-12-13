@@ -101,8 +101,8 @@
          1. HERO：メンバーズカード ＋ リフト券を探す
     ====================================================================== -->
     <header class="px-5 pt-6 pb-8 bg-gradient-to-b from-snow to-white">
-      <!-- メンバーズカード（黄金比 1.618:1） -->
-      <div class="relative w-full aspect-[1.618/1] rounded-[20px] p-6 text-white shadow-[0_20px_40px_-12px_rgba(11,19,32,0.28)] bg-gradient-to-br from-alpine via-[#0F2442] to-[#024A74] ring-1 ring-white/10 overflow-hidden shine-effect flex flex-col justify-between">
+      <!-- メンバーズカード（背景デザイン維持・小型端末でも見切れない最小高さ＆余白設計） -->
+      <div class="relative w-full min-h-[196px] sm:aspect-[1.618/1] rounded-[20px] px-5 py-4 sm:p-6 text-white shadow-[0_20px_40px_-12px_rgba(11,19,32,0.28)] bg-gradient-to-br from-alpine via-[#0F2442] to-[#024A74] ring-1 ring-white/10 overflow-hidden shine-effect flex flex-col justify-between gap-3">
         <div class="absolute -top-16 -right-16 w-48 h-48 bg-glacierBright/15 rounded-full blur-2xl pointer-events-none"></div>
         <div class="absolute -bottom-16 -left-16 w-40 h-40 bg-glacier/20 rounded-full blur-xl pointer-events-none"></div>
         <svg class="absolute right-0 bottom-0 w-48 h-48 text-white/[0.035] pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
@@ -111,33 +111,33 @@
           <circle cx="170" cy="170" r="140" stroke="currentColor" stroke-width="1.2"/>
         </svg>
 
-        <!-- カードヘッダー -->
-        <div class="flex justify-between items-center relative z-10">
-          <span class="font-eng text-[10px] font-bold tracking-[0.24em] text-glacierBright/90 uppercase">
+        <!-- カードヘッダー（右上にアースホッパーロゴを配置） -->
+        <div class="flex justify-between items-center gap-2 relative z-10 shrink-0">
+          <span class="font-eng text-[10px] font-bold tracking-[0.24em] text-glacierBright/90 uppercase shrink-0">
             MEMBER CARD
           </span>
           <img src="logo.png" alt="EARTH HOPPER" width="120" height="27" decoding="async"
-               class="h-5 w-auto object-contain opacity-95">
+               class="h-4 sm:h-5 w-auto max-w-[130px] object-contain opacity-95 shrink-0">
         </div>
 
         <!-- 保有マイル -->
         <div class="relative z-10 my-auto">
-          <p class="text-[11px] font-medium tracking-wider text-white/75 mb-1">保有マイル</p>
+          <p class="text-[11px] font-medium tracking-wider text-white/75 mb-0.5 sm:mb-1">保有マイル</p>
           <div class="flex items-baseline gap-1.5">
-            <span class="text-[44px] leading-none font-extrabold font-eng tracking-tight tabular-nums">500</span>
-            <span class="text-base font-bold text-glacierBright font-eng">M</span>
+            <span class="text-[36px] sm:text-[44px] leading-none font-extrabold font-eng tracking-tight tabular-nums">500</span>
+            <span class="text-sm sm:text-base font-bold text-glacierBright font-eng">M</span>
           </div>
         </div>
 
-        <!-- カードフッター -->
-        <div class="relative z-10 pt-3 border-t border-white/15 flex items-end justify-between gap-2">
-          <div>
-            <p class="text-[10px] text-white/65 font-medium tracking-wider mb-0.5">有効期限</p>
-            <p class="text-[14px] font-bold text-white tracking-wide font-eng tabular-nums">2027/12/1</p>
+        <!-- カードフッター（有効期限・累計獲得が見切れないよう高さと折り返しを防止） -->
+        <div class="relative z-10 pt-2.5 sm:pt-3 border-t border-white/15 flex items-end justify-between gap-2 shrink-0">
+          <div class="min-w-0">
+            <p class="text-[10px] text-white/65 font-medium tracking-wider mb-0.5 leading-none">有効期限</p>
+            <p class="text-[13px] sm:text-[14px] font-bold text-white tracking-wide font-eng tabular-nums leading-tight whitespace-nowrap">2027/12/1</p>
           </div>
-          <div class="text-right">
-            <p class="text-[10px] text-white/65 font-medium tracking-wider mb-0.5">累計獲得</p>
-            <p class="text-[14px] font-bold text-glacierBright font-eng tabular-nums">500 <span class="text-xs font-semibold">M</span></p>
+          <div class="text-right min-w-0">
+            <p class="text-[10px] text-white/65 font-medium tracking-wider mb-0.5 leading-none">累計獲得</p>
+            <p class="text-[13px] sm:text-[14px] font-bold text-glacierBright font-eng tabular-nums leading-tight whitespace-nowrap">500 <span class="text-xs font-semibold">M</span></p>
           </div>
         </div>
       </div>
