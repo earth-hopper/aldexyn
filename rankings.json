@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026年12月07日 16:38",
+  "lastUpdated": "2026年12月21日 14:04",
   "categories": {
     "ski_men": {
       "title": "Ski Men",
-      "count": 41,
+      "count": 42,
       "athletes": [
         {
           "japanRank": 1,
@@ -52,12 +52,78 @@
         },
         {
           "japanRank": 2,
+          "worldRank": 101,
+          "name": "Koga Hoshino",
+          "athleteId": "902763",
+          "points": 3600,
+          "image": null,
+          "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 2,
+              "points": 1350,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
+            {
+              "eventName": "2027 The North Face Frontier Qualifier 4*",
+              "place": 23,
+              "points": 385,
+              "counted": false,
+              "date": "2026-08-29T06:00:00Z"
+            },
+            {
+              "eventName": "2027 The North Face Frontier Qualifier 2*",
+              "place": 25,
+              "points": 180,
+              "counted": false,
+              "date": "2026-08-28T06:00:00Z"
+            },
+            {
+              "eventName": "2026 La Rosière Evolution 2 Freeride Qualifier 3*",
+              "place": 8,
+              "points": 650,
+              "counted": true,
+              "date": "2026-04-04T06:00:00Z"
+            },
+            {
+              "eventName": "2026 Valfréjus Freeride Qualifier 4*",
+              "place": 28,
+              "points": 310,
+              "counted": false,
+              "date": "2026-03-18T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Arai Qualifier 3*",
+              "place": 1,
+              "points": 1600,
+              "counted": true,
+              "date": "2026-02-27T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Les Arcs Evolution 2 Freeride Qualifier 4*",
+              "place": null,
+              "points": 0,
+              "counted": false,
+              "date": "2026-01-21T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "japanRank": 3,
           "worldRank": 121,
           "name": "Rentaro Kunimoto",
           "athleteId": "1511577",
           "points": 3210,
           "image": "https://www.liveheats.com/images/b1a3eb1e-f9c0-48f9-a00f-a40b1ca7d669.webp",
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 5,
+              "points": 930,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2027 Santa T, Moais, Freeride Chile Championship IFSA Qualifier 3* ",
               "place": 23,
@@ -94,13 +160,6 @@
               "date": "2026-02-27T07:00:00Z"
             },
             {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 5,
-              "points": 930,
-              "counted": true,
-              "date": "2025-12-14T07:00:00Z"
-            },
-            {
               "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
               "place": 2,
               "points": 850,
@@ -117,13 +176,20 @@
           ]
         },
         {
-          "japanRank": 3,
-          "worldRank": 125,
+          "japanRank": 4,
+          "worldRank": 140,
           "name": "Ryo Osozawa",
           "athleteId": "905984",
-          "points": 3110,
+          "points": 2910,
           "image": null,
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 12,
+              "points": 475,
+              "counted": false,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2027 The North Face Frontier Qualifier 4*",
               "place": 19,
@@ -181,24 +247,17 @@
               "date": "2026-02-27T07:00:00Z"
             },
             {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 7,
-              "points": 730,
-              "counted": true,
-              "date": "2025-12-14T07:00:00Z"
-            },
-            {
               "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
               "place": 6,
               "points": 530,
-              "counted": false,
+              "counted": true,
               "date": "2026-02-01T07:00:00Z"
             }
           ]
         },
         {
-          "japanRank": 4,
-          "worldRank": 143,
+          "japanRank": 5,
+          "worldRank": 145,
           "name": "Yuki Shibata",
           "athleteId": "902750",
           "points": 2850,
@@ -221,13 +280,20 @@
           ]
         },
         {
-          "japanRank": 5,
-          "worldRank": 156,
+          "japanRank": 6,
+          "worldRank": 164,
           "name": "Tomoya Tezuka",
           "athleteId": "1322675",
-          "points": 2730,
+          "points": 2630,
           "image": null,
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 10,
+              "points": 550,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2027 The North Face Frontier Qualifier 4*",
               "place": 15,
@@ -257,13 +323,6 @@
               "date": "2026-02-27T07:00:00Z"
             },
             {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 8,
-              "points": 650,
-              "counted": true,
-              "date": "2025-12-14T07:00:00Z"
-            },
-            {
               "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
               "place": 14,
               "points": 275,
@@ -280,60 +339,8 @@
           ]
         },
         {
-          "japanRank": 6,
-          "worldRank": 164,
-          "name": "Koga Hoshino",
-          "athleteId": "902763",
-          "points": 2635,
-          "image": null,
-          "breakdown": [
-            {
-              "eventName": "2027 The North Face Frontier Qualifier 4*",
-              "place": 23,
-              "points": 385,
-              "counted": true,
-              "date": "2026-08-29T06:00:00Z"
-            },
-            {
-              "eventName": "2027 The North Face Frontier Qualifier 2*",
-              "place": 25,
-              "points": 180,
-              "counted": false,
-              "date": "2026-08-28T06:00:00Z"
-            },
-            {
-              "eventName": "2026 La Rosière Evolution 2 Freeride Qualifier 3*",
-              "place": 8,
-              "points": 650,
-              "counted": true,
-              "date": "2026-04-04T06:00:00Z"
-            },
-            {
-              "eventName": "2026 Valfréjus Freeride Qualifier 4*",
-              "place": 28,
-              "points": 310,
-              "counted": false,
-              "date": "2026-03-18T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Toyo Tires Arai Qualifier 3*",
-              "place": 1,
-              "points": 1600,
-              "counted": true,
-              "date": "2026-02-27T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Les Arcs Evolution 2 Freeride Qualifier 4*",
-              "place": null,
-              "points": 0,
-              "counted": false,
-              "date": "2026-01-21T07:00:00Z"
-            }
-          ]
-        },
-        {
           "japanRank": 7,
-          "worldRank": 201,
+          "worldRank": 202,
           "name": "Kei Ohta",
           "athleteId": "1091912",
           "points": 2252,
@@ -371,41 +378,24 @@
         },
         {
           "japanRank": 8,
-          "worldRank": 212,
-          "name": "Takashi Koyama",
-          "athleteId": "1162097",
-          "points": 2210,
-          "image": null,
-          "breakdown": [
-            {
-              "eventName": "2026 Toyo Tires Hakuba Qualifier 4*",
-              "place": 12,
-              "points": 860,
-              "counted": true,
-              "date": "2026-01-26T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 2,
-              "points": 1350,
-              "counted": true,
-              "date": "2025-12-14T07:00:00Z"
-            }
-          ]
-        },
-        {
-          "japanRank": 9,
-          "worldRank": 229,
+          "worldRank": 235,
           "name": "Takumi Okamura",
           "athleteId": "1090934",
-          "points": 2090,
+          "points": 2055,
           "image": "https://liveheats.com/images/16450b3d-ad08-4c4a-be22-f52ecfcd8acb.webp",
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 17,
+              "points": 370,
+              "counted": false,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2027 The North Face Frontier Qualifier 4*",
               "place": 22,
               "points": 415,
-              "counted": false,
+              "counted": true,
               "date": "2026-08-29T06:00:00Z"
             },
             {
@@ -421,13 +411,6 @@
               "points": 1050,
               "counted": true,
               "date": "2026-02-27T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 13,
-              "points": 450,
-              "counted": true,
-              "date": "2025-12-14T07:00:00Z"
             },
             {
               "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
@@ -446,18 +429,25 @@
           ]
         },
         {
-          "japanRank": 10,
-          "worldRank": 342,
+          "japanRank": 9,
+          "worldRank": 282,
           "name": "Ippo Wada",
           "athleteId": "1752179",
-          "points": 1520,
+          "points": 1720,
           "image": null,
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 8,
+              "points": 650,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2027 Santa T, Moais, Freeride Chile Championship IFSA Qualifier 3* ",
               "place": 13,
               "points": 450,
-              "counted": true,
+              "counted": false,
               "date": "2026-09-16T14:00:00Z"
             },
             {
@@ -491,8 +481,8 @@
           ]
         },
         {
-          "japanRank": 11,
-          "worldRank": 387,
+          "japanRank": 10,
+          "worldRank": 386,
           "name": "Keisuke Tezuka",
           "athleteId": "904799",
           "points": 1357,
@@ -525,6 +515,51 @@
               "points": 0,
               "counted": false,
               "date": "2026-01-21T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "japanRank": 11,
+          "worldRank": 387,
+          "name": "Junichiro Munekawa",
+          "athleteId": "1158636",
+          "points": 1355,
+          "image": null,
+          "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 14,
+              "points": 430,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
+            {
+              "eventName": "2027 Santa T, Moais, Freeride Chile Championship IFSA Qualifier 3* ",
+              "place": 40,
+              "points": 220,
+              "counted": false,
+              "date": "2026-09-16T14:00:00Z"
+            },
+            {
+              "eventName": "2027 Valle Arpa IFSA Qualifier 4*",
+              "place": 26,
+              "points": 330,
+              "counted": true,
+              "date": "2026-09-09T14:00:00Z"
+            },
+            {
+              "eventName": "2027 Las Leñas IFSA Qualifier 3* (FSA Qualifier Four Star)",
+              "place": 9,
+              "points": 595,
+              "counted": true,
+              "date": "2026-08-30T14:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Arai Junior 3*",
+              "place": 6,
+              "points": 315,
+              "counted": false,
+              "date": "2026-02-28T07:00:00Z"
             }
           ]
         },
@@ -582,45 +617,7 @@
         },
         {
           "japanRank": 13,
-          "worldRank": 424,
-          "name": "Junichiro Munekawa",
-          "athleteId": "1158636",
-          "points": 1240,
-          "image": null,
-          "breakdown": [
-            {
-              "eventName": "2027 Santa T, Moais, Freeride Chile Championship IFSA Qualifier 3* ",
-              "place": 40,
-              "points": 220,
-              "counted": false,
-              "date": "2026-09-16T14:00:00Z"
-            },
-            {
-              "eventName": "2027 Valle Arpa IFSA Qualifier 4*",
-              "place": 26,
-              "points": 330,
-              "counted": true,
-              "date": "2026-09-09T14:00:00Z"
-            },
-            {
-              "eventName": "2027 Las Leñas IFSA Qualifier 3* (FSA Qualifier Four Star)",
-              "place": 9,
-              "points": 595,
-              "counted": true,
-              "date": "2026-08-30T14:00:00Z"
-            },
-            {
-              "eventName": "2026 Toyo Tires Arai Junior 3*",
-              "place": 6,
-              "points": 315,
-              "counted": true,
-              "date": "2026-02-28T07:00:00Z"
-            }
-          ]
-        },
-        {
-          "japanRank": 14,
-          "worldRank": 427,
+          "worldRank": 426,
           "name": "Hayato Horie",
           "athleteId": "903055",
           "points": 1230,
@@ -643,8 +640,8 @@
           ]
         },
         {
-          "japanRank": 15,
-          "worldRank": 439,
+          "japanRank": 14,
+          "worldRank": 438,
           "name": "Yuta Nakazato",
           "athleteId": "1189020",
           "points": 1210,
@@ -674,8 +671,39 @@
           ]
         },
         {
+          "japanRank": 15,
+          "worldRank": 504,
+          "name": "Mark Yokokawa",
+          "athleteId": "1523479",
+          "points": 1057,
+          "image": null,
+          "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 9,
+              "points": 595,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Arai Qualifier 3*",
+              "place": 27,
+              "points": 270,
+              "counted": true,
+              "date": "2026-02-27T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
+              "place": 23,
+              "points": 192,
+              "counted": true,
+              "date": "2026-02-01T07:00:00Z"
+            }
+          ]
+        },
+        {
           "japanRank": 16,
-          "worldRank": 517,
+          "worldRank": 519,
           "name": "Ryoma Igeta",
           "athleteId": "1169646",
           "points": 1030,
@@ -727,7 +755,7 @@
         },
         {
           "japanRank": 17,
-          "worldRank": 546,
+          "worldRank": 548,
           "name": "Takuya Nakahama",
           "athleteId": "1142108",
           "points": 970,
@@ -758,7 +786,7 @@
         },
         {
           "japanRank": 18,
-          "worldRank": 564,
+          "worldRank": 566,
           "name": "Kakeru Maekawa",
           "athleteId": "904813",
           "points": 930,
@@ -775,7 +803,7 @@
         },
         {
           "japanRank": 19,
-          "worldRank": 580,
+          "worldRank": 582,
           "name": "Kouga Takeda",
           "athleteId": "1517714",
           "points": 900,
@@ -799,7 +827,24 @@
         },
         {
           "japanRank": 20,
-          "worldRank": 695,
+          "worldRank": 599,
+          "name": "Takashi Koyama",
+          "athleteId": "1162097",
+          "points": 860,
+          "image": null,
+          "breakdown": [
+            {
+              "eventName": "2026 Toyo Tires Hakuba Qualifier 4*",
+              "place": 12,
+              "points": 860,
+              "counted": true,
+              "date": "2026-01-26T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "japanRank": 21,
+          "worldRank": 700,
           "name": "Takuma Fujita",
           "athleteId": "902764",
           "points": 740,
@@ -822,8 +867,8 @@
           ]
         },
         {
-          "japanRank": 21,
-          "worldRank": 716,
+          "japanRank": 22,
+          "worldRank": 721,
           "name": "Thomas Espitau",
           "athleteId": "1877229",
           "points": 717,
@@ -867,8 +912,8 @@
           ]
         },
         {
-          "japanRank": 22,
-          "worldRank": 784,
+          "japanRank": 23,
+          "worldRank": 785,
           "name": "Kaiwa Namiki",
           "athleteId": "904873",
           "points": 639,
@@ -905,7 +950,7 @@
           ]
         },
         {
-          "japanRank": 23,
+          "japanRank": 24,
           "worldRank": 800,
           "name": "Atsuya Wada",
           "athleteId": "1482998",
@@ -929,7 +974,7 @@
           ]
         },
         {
-          "japanRank": 24,
+          "japanRank": 25,
           "worldRank": 801,
           "name": "Shinji Saiki",
           "athleteId": "902756",
@@ -946,8 +991,8 @@
           ]
         },
         {
-          "japanRank": 25,
-          "worldRank": 846,
+          "japanRank": 26,
+          "worldRank": 847,
           "name": "Ryoma Tada",
           "athleteId": "1120201",
           "points": 550,
@@ -970,8 +1015,8 @@
           ]
         },
         {
-          "japanRank": 26,
-          "worldRank": 933,
+          "japanRank": 27,
+          "worldRank": 935,
           "name": "Kotaro Yamamoto",
           "athleteId": "903054",
           "points": 475,
@@ -987,8 +1032,8 @@
           ]
         },
         {
-          "japanRank": 27,
-          "worldRank": 954,
+          "japanRank": 28,
+          "worldRank": 956,
           "name": "Kai Hanada",
           "athleteId": "1904769",
           "points": 465,
@@ -1011,32 +1056,8 @@
           ]
         },
         {
-          "japanRank": 28,
-          "worldRank": 956,
-          "name": "Mark Yokokawa",
-          "athleteId": "1523479",
-          "points": 462,
-          "image": null,
-          "breakdown": [
-            {
-              "eventName": "2026 Toyo Tires Arai Qualifier 3*",
-              "place": 27,
-              "points": 270,
-              "counted": true,
-              "date": "2026-02-27T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
-              "place": 23,
-              "points": 192,
-              "counted": true,
-              "date": "2026-02-01T07:00:00Z"
-            }
-          ]
-        },
-        {
           "japanRank": 29,
-          "worldRank": 965,
+          "worldRank": 966,
           "name": "Takahiro Yamazaki",
           "athleteId": "1917978",
           "points": 450,
@@ -1053,7 +1074,7 @@
         },
         {
           "japanRank": 30,
-          "worldRank": 979,
+          "worldRank": 980,
           "name": "Takuto Ogawa",
           "athleteId": "1088912",
           "points": 439,
@@ -1077,7 +1098,7 @@
         },
         {
           "japanRank": 31,
-          "worldRank": 1016,
+          "worldRank": 1018,
           "name": "Yuto Yamakawa",
           "athleteId": "1498682",
           "points": 410,
@@ -1094,7 +1115,7 @@
         },
         {
           "japanRank": 32,
-          "worldRank": 1090,
+          "worldRank": 1092,
           "name": "Ryoya Takashima",
           "athleteId": "1434231",
           "points": 353,
@@ -1118,7 +1139,7 @@
         },
         {
           "japanRank": 33,
-          "worldRank": 1095,
+          "worldRank": 1097,
           "name": "Rei Kitano",
           "athleteId": "1091012",
           "points": 350,
@@ -1135,7 +1156,7 @@
         },
         {
           "japanRank": 34,
-          "worldRank": 1102,
+          "worldRank": 1104,
           "name": "Shuya Kaneko",
           "athleteId": "1876986",
           "points": 346,
@@ -1159,7 +1180,24 @@
         },
         {
           "japanRank": 35,
-          "worldRank": 1231,
+          "worldRank": 1110,
+          "name": "Tetsuya Furuno",
+          "athleteId": "1558421",
+          "points": 340,
+          "image": "https://res.cloudinary.com/liveheats-com/image/facebook/w_128,h_128/3450448861756124.webp",
+          "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 19,
+              "points": 340,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "japanRank": 36,
+          "worldRank": 1235,
           "name": "Yosuke Fujii",
           "athleteId": "608870",
           "points": 264,
@@ -1175,8 +1213,8 @@
           ]
         },
         {
-          "japanRank": 36,
-          "worldRank": 1238,
+          "japanRank": 37,
+          "worldRank": 1242,
           "name": "Shogo Morifuji",
           "athleteId": "1936504",
           "points": 260,
@@ -1192,8 +1230,8 @@
           ]
         },
         {
-          "japanRank": 37,
-          "worldRank": 1252,
+          "japanRank": 38,
+          "worldRank": 1256,
           "name": "Daichi Furuya",
           "athleteId": "608862",
           "points": 258,
@@ -1209,8 +1247,8 @@
           ]
         },
         {
-          "japanRank": 38,
-          "worldRank": 1252,
+          "japanRank": 39,
+          "worldRank": 1256,
           "name": "Hayato Takeuchi",
           "athleteId": "906495",
           "points": 258,
@@ -1226,8 +1264,8 @@
           ]
         },
         {
-          "japanRank": 39,
-          "worldRank": 1380,
+          "japanRank": 40,
+          "worldRank": 1383,
           "name": "Saito Masayuki",
           "athleteId": "1483190",
           "points": 193,
@@ -1250,8 +1288,8 @@
           ]
         },
         {
-          "japanRank": 40,
-          "worldRank": 1488,
+          "japanRank": 41,
+          "worldRank": 1489,
           "name": "Akinori Tezuka",
           "athleteId": "1876407",
           "points": 145,
@@ -1267,8 +1305,8 @@
           ]
         },
         {
-          "japanRank": 41,
-          "worldRank": 1490,
+          "japanRank": 42,
+          "worldRank": 1491,
           "name": "RINTO TAJIMA",
           "athleteId": "1919721",
           "points": 141,
@@ -1326,13 +1364,6 @@
               "date": "2026-02-27T07:00:00Z"
             },
             {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 5,
-              "points": 805,
-              "counted": false,
-              "date": "2025-12-14T07:00:00Z"
-            },
-            {
               "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
               "place": 8,
               "points": 320,
@@ -1381,7 +1412,7 @@
         },
         {
           "japanRank": 3,
-          "worldRank": 59,
+          "worldRank": 60,
           "name": "Shoko Suzuki",
           "athleteId": "902897",
           "points": 4125,
@@ -1412,7 +1443,38 @@
         },
         {
           "japanRank": 4,
-          "worldRank": 68,
+          "worldRank": 62,
+          "name": "Yuko Katono",
+          "athleteId": "905395",
+          "points": 3940,
+          "image": null,
+          "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 2,
+              "points": 1300,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Hakuba Qualifier 4*",
+              "place": 5,
+              "points": 1340,
+              "counted": true,
+              "date": "2026-01-26T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Arai Qualifier 3*",
+              "place": 2,
+              "points": 1300,
+              "counted": true,
+              "date": "2026-02-27T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "japanRank": 5,
+          "worldRank": 70,
           "name": "Sachi Hirakawa",
           "athleteId": "905993",
           "points": 3400,
@@ -1435,37 +1497,58 @@
           ]
         },
         {
-          "japanRank": 5,
-          "worldRank": 94,
-          "name": "Yuko Katono",
-          "athleteId": "905395",
-          "points": 2640,
+          "japanRank": 6,
+          "worldRank": 117,
+          "name": "Mayu Himoto",
+          "athleteId": "1928135",
+          "points": 2435,
           "image": null,
           "breakdown": [
             {
-              "eventName": "2026 Toyo Tires Hakuba Qualifier 4*",
-              "place": 5,
-              "points": 1340,
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 1,
+              "points": 1600,
               "counted": true,
-              "date": "2026-01-26T07:00:00Z"
+              "date": "2026-12-12T07:00:00Z"
             },
             {
               "eventName": "2026 Toyo Tires Arai Qualifier 3*",
-              "place": 2,
-              "points": 1300,
+              "place": 10,
+              "points": 410,
               "counted": true,
               "date": "2026-02-27T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
+              "place": 6,
+              "points": 425,
+              "counted": true,
+              "date": "2026-02-01T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 1*",
+              "place": 4,
+              "points": 290,
+              "counted": false,
+              "date": "2026-01-31T07:00:00Z"
             }
           ]
         },
         {
-          "japanRank": 6,
-          "worldRank": 184,
+          "japanRank": 7,
+          "worldRank": 122,
           "name": "Chisato Sasada",
           "athleteId": "902771",
-          "points": 1705,
+          "points": 2340,
           "image": "https://res.cloudinary.com/liveheats-com/image/facebook/w_128,h_128/6311212252248118.webp",
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 3,
+              "points": 1100,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2026 Toyo Tires Arai Qualifier 3*",
               "place": 6,
@@ -1484,19 +1567,26 @@
               "eventName": "2026 Les Arcs Evolution 2 Freeride Qualifier 4*",
               "place": 15,
               "points": 465,
-              "counted": true,
+              "counted": false,
               "date": "2026-01-21T07:00:00Z"
             }
           ]
         },
         {
-          "japanRank": 7,
-          "worldRank": 208,
+          "japanRank": 8,
+          "worldRank": 173,
           "name": "Kahori Aida",
           "athleteId": "1091596",
-          "points": 1530,
+          "points": 1870,
           "image": "https://liveheats.com/images/01c33e87-ec5b-4a6e-9ad3-f0dfc39e5485.webp",
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 6,
+              "points": 690,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2026 Toyo Tires Arai Qualifier 3*",
               "place": 13,
@@ -1522,45 +1612,14 @@
               "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 1*",
               "place": 3,
               "points": 350,
-              "counted": true,
-              "date": "2026-01-31T07:00:00Z"
-            }
-          ]
-        },
-        {
-          "japanRank": 8,
-          "worldRank": 250,
-          "name": "Mayu Himoto",
-          "athleteId": "1928135",
-          "points": 1125,
-          "image": null,
-          "breakdown": [
-            {
-              "eventName": "2026 Toyo Tires Arai Qualifier 3*",
-              "place": 10,
-              "points": 410,
-              "counted": true,
-              "date": "2026-02-27T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 2*",
-              "place": 6,
-              "points": 425,
-              "counted": true,
-              "date": "2026-02-01T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Toyo Tires Yuzawa Nakazato Qualifier 1*",
-              "place": 4,
-              "points": 290,
-              "counted": true,
+              "counted": false,
               "date": "2026-01-31T07:00:00Z"
             }
           ]
         },
         {
           "japanRank": 9,
-          "worldRank": 290,
+          "worldRank": 291,
           "name": "Kaede Hayashi",
           "athleteId": "1956612",
           "points": 965,
@@ -1584,7 +1643,7 @@
         },
         {
           "japanRank": 10,
-          "worldRank": 299,
+          "worldRank": 300,
           "name": "Mizuki Yamaguchi",
           "athleteId": "1892396",
           "points": 910,
@@ -1608,7 +1667,7 @@
         },
         {
           "japanRank": 11,
-          "worldRank": 319,
+          "worldRank": 320,
           "name": "Ayana Onozuka",
           "athleteId": "903076",
           "points": 810,
@@ -1625,7 +1684,7 @@
         },
         {
           "japanRank": 12,
-          "worldRank": 351,
+          "worldRank": 350,
           "name": "Takeuchi Yukine",
           "athleteId": "905991",
           "points": 708,
@@ -1707,12 +1766,19 @@
         },
         {
           "japanRank": 2,
-          "worldRank": 45,
+          "worldRank": 44,
           "name": "Haruki Takeuchi",
           "athleteId": "903210",
-          "points": 4680,
+          "points": 4790,
           "image": "https://liveheats.com/images/b5e6b28b-43c1-4864-a1f1-86f64e91e543.webp",
           "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 6,
+              "points": 690,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
             {
               "eventName": "2027 The North Face Frontier Qualifier 4*",
               "place": 1,
@@ -1724,7 +1790,7 @@
               "eventName": "2027 The North Face Frontier Qualifier 2*",
               "place": 4,
               "points": 580,
-              "counted": true,
+              "counted": false,
               "date": "2026-08-28T06:00:00Z"
             },
             {
@@ -1745,10 +1811,10 @@
         },
         {
           "japanRank": 3,
-          "worldRank": 77,
+          "worldRank": 123,
           "name": "Temma Tamai",
           "athleteId": "1110438",
-          "points": 3305,
+          "points": 2385,
           "image": "https://liveheats.com/images/0832a4e5-319e-4246-b207-9d756111442b.webp",
           "breakdown": [
             {
@@ -1762,7 +1828,7 @@
               "eventName": "2027 The North Face Frontier Qualifier 2*",
               "place": 3,
               "points": 680,
-              "counted": false,
+              "counted": true,
               "date": "2026-08-28T06:00:00Z"
             },
             {
@@ -1778,19 +1844,12 @@
               "points": 805,
               "counted": true,
               "date": "2026-02-27T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 1,
-              "points": 1600,
-              "counted": true,
-              "date": "2025-12-14T07:00:00Z"
             }
           ]
         },
         {
           "japanRank": 4,
-          "worldRank": 139,
+          "worldRank": 140,
           "name": "Hyuga Honjyo",
           "athleteId": "1147223",
           "points": 2100,
@@ -1814,7 +1873,7 @@
         },
         {
           "japanRank": 5,
-          "worldRank": 142,
+          "worldRank": 143,
           "name": "Asahi Yoshino",
           "athleteId": "1913858",
           "points": 2030,
@@ -1838,7 +1897,62 @@
         },
         {
           "japanRank": 6,
-          "worldRank": 183,
+          "worldRank": 145,
+          "name": "Aoi Tezuka",
+          "athleteId": "903230",
+          "points": 2010,
+          "image": "https://liveheats.com/images/d5424425-e7a7-4867-8ab8-9a2077ccc45e.webp",
+          "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 1,
+              "points": 1600,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Arai Junior 3*",
+              "place": 4,
+              "points": 410,
+              "counted": true,
+              "date": "2026-02-28T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "japanRank": 7,
+          "worldRank": 158,
+          "name": "Ichinoshin Maruyama",
+          "athleteId": "1470458",
+          "points": 1860,
+          "image": "https://liveheats.com/images/fb6ebf67-254f-494a-a71b-10990cb25e2a.webp",
+          "breakdown": [
+            {
+              "eventName": "2027 Hemu Freeride Festival Qualifier 3*",
+              "place": 4,
+              "points": 940,
+              "counted": true,
+              "date": "2026-12-12T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Arai Junior 3*",
+              "place": 1,
+              "points": 800,
+              "counted": true,
+              "date": "2026-02-28T07:00:00Z"
+            },
+            {
+              "eventName": "2026 Toyo Tires Yuzawa Nakazato Junior 1*",
+              "place": 4,
+              "points": 120,
+              "counted": true,
+              "date": "2026-01-31T07:00:00Z"
+            }
+          ]
+        },
+        {
+          "japanRank": 8,
+          "worldRank": 186,
           "name": "Toi Hatta",
           "athleteId": "1143337",
           "points": 1605,
@@ -1889,8 +2003,8 @@
           ]
         },
         {
-          "japanRank": 7,
-          "worldRank": 224,
+          "japanRank": 9,
+          "worldRank": 223,
           "name": "Kaito Jinguji",
           "athleteId": "1170844",
           "points": 1258,
@@ -1913,7 +2027,7 @@
           ]
         },
         {
-          "japanRank": 8,
+          "japanRank": 10,
           "worldRank": 235,
           "name": "Yuta Yokoe",
           "athleteId": "1484661",
@@ -1937,8 +2051,8 @@
           ]
         },
         {
-          "japanRank": 9,
-          "worldRank": 251,
+          "japanRank": 11,
+          "worldRank": 249,
           "name": "Asato Yoshida",
           "athleteId": "904835",
           "points": 1100,
@@ -1954,8 +2068,8 @@
           ]
         },
         {
-          "japanRank": 10,
-          "worldRank": 256,
+          "japanRank": 12,
+          "worldRank": 253,
           "name": "Yamato Sato",
           "athleteId": "904866",
           "points": 1090,
@@ -1992,8 +2106,8 @@
           ]
         },
         {
-          "japanRank": 11,
-          "worldRank": 258,
+          "japanRank": 13,
+          "worldRank": 256,
           "name": "Junnosuke Yamaji",
           "athleteId": "1161413",
           "points": 1080,
@@ -2023,8 +2137,8 @@
           ]
         },
         {
-          "japanRank": 12,
-          "worldRank": 262,
+          "japanRank": 14,
+          "worldRank": 259,
           "name": "Takuro Tanaka",
           "athleteId": "903089",
           "points": 1015,
@@ -2061,32 +2175,8 @@
           ]
         },
         {
-          "japanRank": 13,
-          "worldRank": 288,
-          "name": "Ichinoshin Maruyama",
-          "athleteId": "1470458",
-          "points": 920,
-          "image": "https://liveheats.com/images/fb6ebf67-254f-494a-a71b-10990cb25e2a.webp",
-          "breakdown": [
-            {
-              "eventName": "2026 Toyo Tires Arai Junior 3*",
-              "place": 1,
-              "points": 800,
-              "counted": true,
-              "date": "2026-02-28T07:00:00Z"
-            },
-            {
-              "eventName": "2026 Toyo Tires Yuzawa Nakazato Junior 1*",
-              "place": 4,
-              "points": 120,
-              "counted": true,
-              "date": "2026-01-31T07:00:00Z"
-            }
-          ]
-        },
-        {
-          "japanRank": 14,
-          "worldRank": 303,
+          "japanRank": 15,
+          "worldRank": 300,
           "name": "Kotaro Takeda",
           "athleteId": "906486",
           "points": 833,
@@ -2109,8 +2199,8 @@
           ]
         },
         {
-          "japanRank": 15,
-          "worldRank": 320,
+          "japanRank": 16,
+          "worldRank": 316,
           "name": "Masaru Shibata",
           "athleteId": "955056",
           "points": 760,
@@ -2133,8 +2223,8 @@
           ]
         },
         {
-          "japanRank": 16,
-          "worldRank": 323,
+          "japanRank": 17,
+          "worldRank": 318,
           "name": "Keijiro Oka",
           "athleteId": "904807",
           "points": 750,
@@ -2150,8 +2240,8 @@
           ]
         },
         {
-          "japanRank": 17,
-          "worldRank": 324,
+          "japanRank": 18,
+          "worldRank": 319,
           "name": "Shuzaburo Otsubo",
           "athleteId": "905994",
           "points": 730,
@@ -2167,8 +2257,8 @@
           ]
         },
         {
-          "japanRank": 18,
-          "worldRank": 335,
+          "japanRank": 19,
+          "worldRank": 330,
           "name": "Yoshikazu Arai",
           "athleteId": "1098980",
           "points": 680,
@@ -2184,8 +2274,8 @@
           ]
         },
         {
-          "japanRank": 19,
-          "worldRank": 351,
+          "japanRank": 20,
+          "worldRank": 346,
           "name": "Hayato Mikami",
           "athleteId": "1444368",
           "points": 640,
@@ -2201,8 +2291,8 @@
           ]
         },
         {
-          "japanRank": 20,
-          "worldRank": 360,
+          "japanRank": 21,
+          "worldRank": 355,
           "name": "Hiroshi Tamekuchi",
           "athleteId": "905996",
           "points": 600,
@@ -2218,8 +2308,8 @@
           ]
         },
         {
-          "japanRank": 21,
-          "worldRank": 360,
+          "japanRank": 22,
+          "worldRank": 355,
           "name": "Kaito Ichinose",
           "athleteId": "1877150",
           "points": 600,
@@ -2235,8 +2325,8 @@
           ]
         },
         {
-          "japanRank": 22,
-          "worldRank": 382,
+          "japanRank": 23,
+          "worldRank": 377,
           "name": "Takahiro Nishii",
           "athleteId": "1091011",
           "points": 570,
@@ -2259,8 +2349,8 @@
           ]
         },
         {
-          "japanRank": 23,
-          "worldRank": 382,
+          "japanRank": 24,
+          "worldRank": 377,
           "name": "Yasutoshi Suzuki",
           "athleteId": "1491009",
           "points": 570,
@@ -2283,8 +2373,8 @@
           ]
         },
         {
-          "japanRank": 24,
-          "worldRank": 402,
+          "japanRank": 25,
+          "worldRank": 398,
           "name": "Yuto Yashiro",
           "athleteId": "904837",
           "points": 505,
@@ -2300,8 +2390,8 @@
           ]
         },
         {
-          "japanRank": 25,
-          "worldRank": 416,
+          "japanRank": 26,
+          "worldRank": 413,
           "name": "shusuke uchikata",
           "athleteId": "1482899",
           "points": 460,
@@ -2317,8 +2407,8 @@
           ]
         },
         {
-          "japanRank": 26,
-          "worldRank": 424,
+          "japanRank": 27,
+          "worldRank": 421,
           "name": "Kakeru Higashino",
           "athleteId": "1091426",
           "points": 450,
@@ -2334,8 +2424,8 @@
           ]
         },
         {
-          "japanRank": 27,
-          "worldRank": 430,
+          "japanRank": 28,
+          "worldRank": 427,
           "name": "Masaaki Horisawa",
           "athleteId": "904838",
           "points": 441,
@@ -2365,25 +2455,8 @@
           ]
         },
         {
-          "japanRank": 28,
-          "worldRank": 445,
-          "name": "Aoi Tezuka",
-          "athleteId": "903230",
-          "points": 410,
-          "image": "https://liveheats.com/images/d5424425-e7a7-4867-8ab8-9a2077ccc45e.webp",
-          "breakdown": [
-            {
-              "eventName": "2026 Toyo Tires Arai Junior 3*",
-              "place": 4,
-              "points": 410,
-              "counted": true,
-              "date": "2026-02-28T07:00:00Z"
-            }
-          ]
-        },
-        {
           "japanRank": 29,
-          "worldRank": 448,
+          "worldRank": 444,
           "name": "Kuya Kubota",
           "athleteId": "1123281",
           "points": 400,
@@ -2400,7 +2473,7 @@
         },
         {
           "japanRank": 30,
-          "worldRank": 449,
+          "worldRank": 445,
           "name": "Takashi Yao",
           "athleteId": "1160385",
           "points": 378,
@@ -2431,7 +2504,7 @@
         },
         {
           "japanRank": 31,
-          "worldRank": 458,
+          "worldRank": 454,
           "name": "Riku Shioya",
           "athleteId": "1940180",
           "points": 369,
@@ -2455,7 +2528,7 @@
         },
         {
           "japanRank": 32,
-          "worldRank": 476,
+          "worldRank": 471,
           "name": "Yoshiaki Takamura",
           "athleteId": "1883478",
           "points": 361,
@@ -2479,7 +2552,7 @@
         },
         {
           "japanRank": 33,
-          "worldRank": 477,
+          "worldRank": 472,
           "name": "Sei Murai",
           "athleteId": "1478451",
           "points": 360,
@@ -2496,7 +2569,7 @@
         },
         {
           "japanRank": 34,
-          "worldRank": 519,
+          "worldRank": 514,
           "name": "Kazuki Ito",
           "athleteId": "1963283",
           "points": 290,
@@ -2513,7 +2586,7 @@
         },
         {
           "japanRank": 35,
-          "worldRank": 519,
+          "worldRank": 514,
           "name": "Yudai Yokoyama",
           "athleteId": "1877454",
           "points": 290,
@@ -2530,7 +2603,7 @@
         },
         {
           "japanRank": 36,
-          "worldRank": 538,
+          "worldRank": 532,
           "name": "Ryohei Yamaguchi",
           "athleteId": "1932670",
           "points": 276,
@@ -2554,7 +2627,7 @@
         },
         {
           "japanRank": 37,
-          "worldRank": 575,
+          "worldRank": 567,
           "name": "RIKUTO WATANABE",
           "athleteId": "1876426",
           "points": 220,
@@ -2571,7 +2644,7 @@
         },
         {
           "japanRank": 38,
-          "worldRank": 656,
+          "worldRank": 647,
           "name": "Yuki Arakawa",
           "athleteId": "1946813",
           "points": 131,
@@ -2588,7 +2661,7 @@
         },
         {
           "japanRank": 39,
-          "worldRank": 669,
+          "worldRank": 657,
           "name": "Koji Ueno",
           "athleteId": "1150689",
           "points": 114,
@@ -2607,7 +2680,7 @@
     },
     "snowboard_women": {
       "title": "Snowboard Women",
-      "count": 13,
+      "count": 12,
       "athletes": [
         {
           "japanRank": 1,
@@ -2888,7 +2961,7 @@
         },
         {
           "japanRank": 7,
-          "worldRank": 105,
+          "worldRank": 104,
           "name": "Koharu Hatta",
           "athleteId": "904858",
           "points": 2175,
@@ -2919,7 +2992,7 @@
         },
         {
           "japanRank": 8,
-          "worldRank": 121,
+          "worldRank": 123,
           "name": "Risa Nakashima",
           "athleteId": "1091354",
           "points": 1760,
@@ -2964,7 +3037,7 @@
         },
         {
           "japanRank": 9,
-          "worldRank": 142,
+          "worldRank": 143,
           "name": "Rina Kawanami",
           "athleteId": "1156499",
           "points": 1370,
@@ -2988,24 +3061,7 @@
         },
         {
           "japanRank": 10,
-          "worldRank": 156,
-          "name": "Ayumi Kitahara",
-          "athleteId": "903094",
-          "points": 1100,
-          "image": "https://liveheats.com/images/429494cf-b5e7-44f0-bbbc-c20f68193c58.webp",
-          "breakdown": [
-            {
-              "eventName": "2026 Hemu Freeride Festival Qualifier 3*",
-              "place": 3,
-              "points": 1100,
-              "counted": true,
-              "date": "2025-12-14T07:00:00Z"
-            }
-          ]
-        },
-        {
-          "japanRank": 11,
-          "worldRank": 163,
+          "worldRank": 165,
           "name": "Hitomi Ito",
           "athleteId": "1138314",
           "points": 1055,
@@ -3028,8 +3084,8 @@
           ]
         },
         {
-          "japanRank": 12,
-          "worldRank": 206,
+          "japanRank": 11,
+          "worldRank": 209,
           "name": "Yui Kotani",
           "athleteId": "1941962",
           "points": 600,
@@ -3045,8 +3101,8 @@
           ]
         },
         {
-          "japanRank": 13,
-          "worldRank": 288,
+          "japanRank": 12,
+          "worldRank": 281,
           "name": "Rio Hanzawa",
           "athleteId": "1089606",
           "points": 190,
