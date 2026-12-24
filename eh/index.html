@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja" class="scroll-smooth">
 <head>
+  <meta name="business-profile-verification" content="ks1f8Xe2V4P3oCvNFMsGSRfIKJcvssWVp00eMeU7gDU">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <link rel="preload" as="image" href="/hero-poster.webp" fetchpriority="high">
@@ -161,6 +162,18 @@
         "@id": "https://www.hopper.earth/#service"
       },
       "hasPart": [
+        {
+          "@id": "https://www.hopper.earth/area/nagano.html#article"
+        },
+        {
+          "@id": "https://www.hopper.earth/area/niigata.html#article"
+        },
+        {
+          "@id": "https://www.hopper.earth/area/gunma.html#article"
+        },
+        {
+          "@id": "https://www.hopper.earth/area/hokkaido.html#article"
+        },
         {
           "@id": "https://www.hopper.earth/lift-tickets-guide.html#article"
         },
@@ -427,6 +440,97 @@
             <svg class="w-4 h-4 fill-white shrink-0" aria-hidden="true"><use href="#icon-line"></use></svg>
             <span>LINEで対象スキー場を見る</span>
           </a>
+        </div>
+
+        <!-- 主要エリア別スキー場比較ガイド（案7：写真＋全スキー場名） -->
+        <div class="mt-7 pt-8 border-t border-slate-200">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+            <div>
+              <p class="font-eng text-xs font-bold tracking-[0.2em] text-glacier uppercase mb-1">AREA GUIDES</p>
+              <h3 class="text-xl sm:text-2xl font-black text-ink leading-snug">
+                主要エリアのスキー場を徹底比較
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slateText">コースの斜度・距離・アクセスから選ぶ</p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+            <!-- 長野県 -->
+            <a href="/area/nagano.html" data-area-guide="nagano" class="group block">
+              <div class="relative rounded-xl overflow-hidden aspect-[21/9] bg-alpine mb-3">
+                <img src="/area/img/nagano-hero.webp" alt="長野県のスキー場比較" loading="lazy" decoding="async"
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-alpine/75 via-alpine/20 to-transparent"></div>
+                <p class="absolute bottom-3 left-4 right-4 flex items-baseline justify-between text-white">
+                  <span class="text-base sm:text-lg font-black">長野県のおすすめ6選</span>
+                  <span class="font-eng text-xs font-bold text-glacierBright">NAGANO</span>
+                </p>
+              </div>
+              <div class="flex items-start justify-between gap-3">
+                <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                  白馬八方尾根・爺ガ岳・戸隠・竜王・八千穂高原・御嶽
+                </p>
+                <svg class="w-4 h-4 text-glacier fill-none stroke-current shrink-0 mt-1 transition-transform group-hover:translate-x-1" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+              </div>
+            </a>
+
+            <!-- 新潟県 -->
+            <a href="/area/niigata.html" data-area-guide="niigata" class="group block">
+              <div class="relative rounded-xl overflow-hidden aspect-[21/9] bg-alpine mb-3">
+                <img src="/area/img/niigata-hero.webp" alt="新潟県のスキー場比較" loading="lazy" decoding="async"
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-alpine/75 via-alpine/20 to-transparent"></div>
+                <p class="absolute bottom-3 left-4 right-4 flex items-baseline justify-between text-white">
+                  <span class="text-base sm:text-lg font-black">新潟県のおすすめ9選</span>
+                  <span class="font-eng text-xs font-bold text-glacierBright">NIIGATA</span>
+                </p>
+              </div>
+              <div class="flex items-start justify-between gap-3">
+                <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                  神立・湯沢中里・舞子・ムイカ・池の平温泉アルペンブリック・赤倉観光・アライ・キューピットバレイ・ニノックス
+                </p>
+                <svg class="w-4 h-4 text-glacier fill-none stroke-current shrink-0 mt-1 transition-transform group-hover:translate-x-1" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+              </div>
+            </a>
+
+            <!-- 群馬県 -->
+            <a href="/area/gunma.html" data-area-guide="gunma" class="group block">
+              <div class="relative rounded-xl overflow-hidden aspect-[21/9] bg-alpine mb-3">
+                <img src="/area/img/gunma-hero.webp" alt="群馬県のスキー場比較" loading="lazy" decoding="async"
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-alpine/75 via-alpine/20 to-transparent"></div>
+                <p class="absolute bottom-3 left-4 right-4 flex items-baseline justify-between text-white">
+                  <span class="text-base sm:text-lg font-black">群馬県のおすすめ5選</span>
+                  <span class="font-eng text-xs font-bold text-glacierBright">GUNMA</span>
+                </p>
+              </div>
+              <div class="flex items-start justify-between gap-3">
+                <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                  たんばら・川場・ホワイトワールド尾瀬岩鞍・オグナほたか・パルコール嬬恋
+                </p>
+                <svg class="w-4 h-4 text-glacier fill-none stroke-current shrink-0 mt-1 transition-transform group-hover:translate-x-1" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+              </div>
+            </a>
+
+            <!-- 北海道 -->
+            <a href="/area/hokkaido.html" data-area-guide="hokkaido" class="group block">
+              <div class="relative rounded-xl overflow-hidden aspect-[21/9] bg-alpine mb-3">
+                <img src="/area/img/hokkaido-hero.webp" alt="北海道のスキー場比較" loading="lazy" decoding="async"
+                     class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-alpine/75 via-alpine/20 to-transparent"></div>
+                <p class="absolute bottom-3 left-4 right-4 flex items-baseline justify-between text-white">
+                  <span class="text-base sm:text-lg font-black">北海道のおすすめ5選</span>
+                  <span class="font-eng text-xs font-bold text-glacierBright">HOKKAIDO</span>
+                </p>
+              </div>
+              <div class="flex items-start justify-between gap-3">
+                <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                  さっぽろばんけい・キャンモア・ぴっぷ・名寄ピヤシリ・今金町ピリカ
+                </p>
+                <svg class="w-4 h-4 text-glacier fill-none stroke-current shrink-0 mt-1 transition-transform group-hover:translate-x-1" stroke-width="2.5" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+              </div>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -975,6 +1079,9 @@
       }
       document.querySelectorAll('[data-cta]').forEach(a=>{
         a.addEventListener('click',()=>track('line_cta_click',{cta_position:a.dataset.cta}));
+      });
+      document.querySelectorAll('[data-area-guide]').forEach(a=>{
+        a.addEventListener('click',()=>track('area_guide_click',{region_id:a.dataset.areaGuide}));
       });
       document.querySelectorAll('[data-faq]').forEach(d=>{
         d.addEventListener('toggle',()=>{if(d.open) track('faq_open',{faq_id:d.dataset.faq})});
